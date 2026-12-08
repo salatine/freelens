@@ -72,6 +72,157 @@ exports[`listing active helm repositories in preferences > when navigating to pr
           />
         </div>
       </div>
+      <div
+        class="tabBar"
+        data-testid="app-tab-bar"
+      >
+        <div
+          aria-label="Open tabs"
+          class="tabList"
+          role="tablist"
+        >
+          <div
+            aria-describedby="DndDescribedBy-0"
+            aria-disabled="false"
+            aria-roledescription="sortable"
+            aria-selected="true"
+            class="tabItem active"
+            data-tab-active="true"
+            data-tab-ephemeral="true"
+            data-tab-pinned="false"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
+            role="tab"
+            style="transition: transform 0ms linear;"
+            tabindex="0"
+          >
+            <i
+              class="Icon tabIcon material focusable"
+              style="--size: 14px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="settings"
+              >
+                settings
+              </span>
+            </i>
+            <span
+              class="title ephemeral"
+            >
+              Preferences
+            </span>
+            <span
+              aria-label="Close Preferences"
+              class="closeButton"
+              data-testid="app-tab-close-some-irrelevant-random-id"
+              role="button"
+              tabindex="-1"
+            >
+              <i
+                class="Icon material focusable"
+                style="--size: 13px;"
+              >
+                <span
+                  class="icon"
+                  data-icon-name="close"
+                >
+                  close
+                </span>
+              </i>
+              <div>
+                Close (⌘W)
+              </div>
+            </span>
+          </div>
+          <div
+            id="DndDescribedBy-0"
+            style="display: none;"
+          >
+            
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+          </div>
+          <div
+            aria-atomic="true"
+            aria-live="assertive"
+            id="DndLiveRegion-0"
+            role="status"
+            style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+          />
+        </div>
+        <div
+          class="actions"
+        >
+          <button
+            aria-label="New Tab"
+            class="actionButton"
+            data-testid="tab-bar-new-tab"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="add"
+              >
+                add
+              </span>
+            </i>
+            <div>
+              New Tab (⌘T)
+            </div>
+          </button>
+          <button
+            aria-label="Toggle contextual tab filtering"
+            aria-pressed="false"
+            class="actionButton"
+            data-testid="tab-bar-contextual-filter"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 15px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="filter_list"
+              >
+                filter_list
+              </span>
+            </i>
+            <div>
+              Filter tabs by active context
+            </div>
+          </button>
+          <button
+            aria-label="All open tabs"
+            class="actionButton"
+            data-testid="tab-bar-all-tabs-menu"
+            id="app-tab-bar-all-tabs-trigger"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="expand_more"
+              >
+                expand_more
+              </span>
+            </i>
+            <div>
+              All open tabs
+            </div>
+          </button>
+        </div>
+      </div>
       <main>
         <div
           id="lens-views"
@@ -803,7 +954,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="0"
           >
             <div
-              aria-describedby="DndDescribedBy-0"
+              aria-describedby="DndDescribedBy-1"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -828,7 +979,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="1"
           >
             <div
-              aria-describedby="DndDescribedBy-0"
+              aria-describedby="DndDescribedBy-1"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -889,7 +1040,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="11"
           />
           <div
-            id="DndDescribedBy-0"
+            id="DndDescribedBy-1"
             style="display: none;"
           >
             
@@ -901,7 +1052,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
           <div
             aria-atomic="true"
             aria-live="assertive"
-            id="DndLiveRegion-0"
+            id="DndLiveRegion-1"
             role="status"
             style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
           />
@@ -1034,6 +1185,157 @@ exports[`listing active helm repositories in preferences > when navigating to pr
           />
         </div>
       </div>
+      <div
+        class="tabBar"
+        data-testid="app-tab-bar"
+      >
+        <div
+          aria-label="Open tabs"
+          class="tabList"
+          role="tablist"
+        >
+          <div
+            aria-describedby="DndDescribedBy-36"
+            aria-disabled="false"
+            aria-roledescription="sortable"
+            aria-selected="true"
+            class="tabItem active"
+            data-tab-active="true"
+            data-tab-ephemeral="true"
+            data-tab-pinned="false"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
+            role="tab"
+            style="transition: transform 0ms linear;"
+            tabindex="0"
+          >
+            <i
+              class="Icon tabIcon material focusable"
+              style="--size: 14px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="settings"
+              >
+                settings
+              </span>
+            </i>
+            <span
+              class="title ephemeral"
+            >
+              Preferences
+            </span>
+            <span
+              aria-label="Close Preferences"
+              class="closeButton"
+              data-testid="app-tab-close-some-irrelevant-random-id"
+              role="button"
+              tabindex="-1"
+            >
+              <i
+                class="Icon material focusable"
+                style="--size: 13px;"
+              >
+                <span
+                  class="icon"
+                  data-icon-name="close"
+                >
+                  close
+                </span>
+              </i>
+              <div>
+                Close (⌘W)
+              </div>
+            </span>
+          </div>
+          <div
+            id="DndDescribedBy-36"
+            style="display: none;"
+          >
+            
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+          </div>
+          <div
+            aria-atomic="true"
+            aria-live="assertive"
+            id="DndLiveRegion-36"
+            role="status"
+            style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+          />
+        </div>
+        <div
+          class="actions"
+        >
+          <button
+            aria-label="New Tab"
+            class="actionButton"
+            data-testid="tab-bar-new-tab"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="add"
+              >
+                add
+              </span>
+            </i>
+            <div>
+              New Tab (⌘T)
+            </div>
+          </button>
+          <button
+            aria-label="Toggle contextual tab filtering"
+            aria-pressed="false"
+            class="actionButton"
+            data-testid="tab-bar-contextual-filter"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 15px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="filter_list"
+              >
+                filter_list
+              </span>
+            </i>
+            <div>
+              Filter tabs by active context
+            </div>
+          </button>
+          <button
+            aria-label="All open tabs"
+            class="actionButton"
+            data-testid="tab-bar-all-tabs-menu"
+            id="app-tab-bar-all-tabs-trigger"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="expand_more"
+              >
+                expand_more
+              </span>
+            </i>
+            <div>
+              All open tabs
+            </div>
+          </button>
+        </div>
+      </div>
       <main>
         <div
           id="lens-views"
@@ -1765,7 +2067,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="0"
           >
             <div
-              aria-describedby="DndDescribedBy-18"
+              aria-describedby="DndDescribedBy-37"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -1790,7 +2092,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="1"
           >
             <div
-              aria-describedby="DndDescribedBy-18"
+              aria-describedby="DndDescribedBy-37"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -1851,7 +2153,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="11"
           />
           <div
-            id="DndDescribedBy-18"
+            id="DndDescribedBy-37"
             style="display: none;"
           >
             
@@ -1863,7 +2165,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
           <div
             aria-atomic="true"
             aria-live="assertive"
-            id="DndLiveRegion-18"
+            id="DndLiveRegion-37"
             role="status"
             style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
           />
@@ -1994,6 +2296,157 @@ exports[`listing active helm repositories in preferences > when navigating to pr
           <div
             class="separator"
           />
+        </div>
+      </div>
+      <div
+        class="tabBar"
+        data-testid="app-tab-bar"
+      >
+        <div
+          aria-label="Open tabs"
+          class="tabList"
+          role="tablist"
+        >
+          <div
+            aria-describedby="DndDescribedBy-48"
+            aria-disabled="false"
+            aria-roledescription="sortable"
+            aria-selected="true"
+            class="tabItem active"
+            data-tab-active="true"
+            data-tab-ephemeral="true"
+            data-tab-pinned="false"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
+            role="tab"
+            style="transition: transform 0ms linear;"
+            tabindex="0"
+          >
+            <i
+              class="Icon tabIcon material focusable"
+              style="--size: 14px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="settings"
+              >
+                settings
+              </span>
+            </i>
+            <span
+              class="title ephemeral"
+            >
+              Preferences
+            </span>
+            <span
+              aria-label="Close Preferences"
+              class="closeButton"
+              data-testid="app-tab-close-some-irrelevant-random-id"
+              role="button"
+              tabindex="-1"
+            >
+              <i
+                class="Icon material focusable"
+                style="--size: 13px;"
+              >
+                <span
+                  class="icon"
+                  data-icon-name="close"
+                >
+                  close
+                </span>
+              </i>
+              <div>
+                Close (⌘W)
+              </div>
+            </span>
+          </div>
+          <div
+            id="DndDescribedBy-48"
+            style="display: none;"
+          >
+            
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+          </div>
+          <div
+            aria-atomic="true"
+            aria-live="assertive"
+            id="DndLiveRegion-48"
+            role="status"
+            style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+          />
+        </div>
+        <div
+          class="actions"
+        >
+          <button
+            aria-label="New Tab"
+            class="actionButton"
+            data-testid="tab-bar-new-tab"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="add"
+              >
+                add
+              </span>
+            </i>
+            <div>
+              New Tab (⌘T)
+            </div>
+          </button>
+          <button
+            aria-label="Toggle contextual tab filtering"
+            aria-pressed="false"
+            class="actionButton"
+            data-testid="tab-bar-contextual-filter"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 15px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="filter_list"
+              >
+                filter_list
+              </span>
+            </i>
+            <div>
+              Filter tabs by active context
+            </div>
+          </button>
+          <button
+            aria-label="All open tabs"
+            class="actionButton"
+            data-testid="tab-bar-all-tabs-menu"
+            id="app-tab-bar-all-tabs-trigger"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="expand_more"
+              >
+                expand_more
+              </span>
+            </i>
+            <div>
+              All open tabs
+            </div>
+          </button>
         </div>
       </div>
       <main>
@@ -2616,7 +3069,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="0"
           >
             <div
-              aria-describedby="DndDescribedBy-24"
+              aria-describedby="DndDescribedBy-49"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -2641,7 +3094,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="1"
           >
             <div
-              aria-describedby="DndDescribedBy-24"
+              aria-describedby="DndDescribedBy-49"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -2702,7 +3155,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="11"
           />
           <div
-            id="DndDescribedBy-24"
+            id="DndDescribedBy-49"
             style="display: none;"
           >
             
@@ -2714,7 +3167,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
           <div
             aria-atomic="true"
             aria-live="assertive"
-            id="DndLiveRegion-24"
+            id="DndLiveRegion-49"
             role="status"
             style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
           />
@@ -2845,6 +3298,157 @@ exports[`listing active helm repositories in preferences > when navigating to pr
           <div
             class="separator"
           />
+        </div>
+      </div>
+      <div
+        class="tabBar"
+        data-testid="app-tab-bar"
+      >
+        <div
+          aria-label="Open tabs"
+          class="tabList"
+          role="tablist"
+        >
+          <div
+            aria-describedby="DndDescribedBy-50"
+            aria-disabled="false"
+            aria-roledescription="sortable"
+            aria-selected="true"
+            class="tabItem active"
+            data-tab-active="true"
+            data-tab-ephemeral="true"
+            data-tab-pinned="false"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
+            role="tab"
+            style="transition: transform 0ms linear;"
+            tabindex="0"
+          >
+            <i
+              class="Icon tabIcon material focusable"
+              style="--size: 14px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="settings"
+              >
+                settings
+              </span>
+            </i>
+            <span
+              class="title ephemeral"
+            >
+              Preferences
+            </span>
+            <span
+              aria-label="Close Preferences"
+              class="closeButton"
+              data-testid="app-tab-close-some-irrelevant-random-id"
+              role="button"
+              tabindex="-1"
+            >
+              <i
+                class="Icon material focusable"
+                style="--size: 13px;"
+              >
+                <span
+                  class="icon"
+                  data-icon-name="close"
+                >
+                  close
+                </span>
+              </i>
+              <div>
+                Close (⌘W)
+              </div>
+            </span>
+          </div>
+          <div
+            id="DndDescribedBy-50"
+            style="display: none;"
+          >
+            
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+          </div>
+          <div
+            aria-atomic="true"
+            aria-live="assertive"
+            id="DndLiveRegion-50"
+            role="status"
+            style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+          />
+        </div>
+        <div
+          class="actions"
+        >
+          <button
+            aria-label="New Tab"
+            class="actionButton"
+            data-testid="tab-bar-new-tab"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="add"
+              >
+                add
+              </span>
+            </i>
+            <div>
+              New Tab (⌘T)
+            </div>
+          </button>
+          <button
+            aria-label="Toggle contextual tab filtering"
+            aria-pressed="false"
+            class="actionButton"
+            data-testid="tab-bar-contextual-filter"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 15px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="filter_list"
+              >
+                filter_list
+              </span>
+            </i>
+            <div>
+              Filter tabs by active context
+            </div>
+          </button>
+          <button
+            aria-label="All open tabs"
+            class="actionButton"
+            data-testid="tab-bar-all-tabs-menu"
+            id="app-tab-bar-all-tabs-trigger"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="expand_more"
+              >
+                expand_more
+              </span>
+            </i>
+            <div>
+              All open tabs
+            </div>
+          </button>
         </div>
       </div>
       <main>
@@ -3553,7 +4157,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="0"
           >
             <div
-              aria-describedby="DndDescribedBy-25"
+              aria-describedby="DndDescribedBy-51"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -3578,7 +4182,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="1"
           >
             <div
-              aria-describedby="DndDescribedBy-25"
+              aria-describedby="DndDescribedBy-51"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -3639,7 +4243,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="11"
           />
           <div
-            id="DndDescribedBy-25"
+            id="DndDescribedBy-51"
             style="display: none;"
           >
             
@@ -3651,7 +4255,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
           <div
             aria-atomic="true"
             aria-live="assertive"
-            id="DndLiveRegion-25"
+            id="DndLiveRegion-51"
             role="status"
             style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
           />
@@ -3782,6 +4386,157 @@ exports[`listing active helm repositories in preferences > when navigating to pr
           <div
             class="separator"
           />
+        </div>
+      </div>
+      <div
+        class="tabBar"
+        data-testid="app-tab-bar"
+      >
+        <div
+          aria-label="Open tabs"
+          class="tabList"
+          role="tablist"
+        >
+          <div
+            aria-describedby="DndDescribedBy-56"
+            aria-disabled="false"
+            aria-roledescription="sortable"
+            aria-selected="true"
+            class="tabItem active"
+            data-tab-active="true"
+            data-tab-ephemeral="true"
+            data-tab-pinned="false"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
+            role="tab"
+            style="transition: transform 0ms linear;"
+            tabindex="0"
+          >
+            <i
+              class="Icon tabIcon material focusable"
+              style="--size: 14px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="settings"
+              >
+                settings
+              </span>
+            </i>
+            <span
+              class="title ephemeral"
+            >
+              Preferences
+            </span>
+            <span
+              aria-label="Close Preferences"
+              class="closeButton"
+              data-testid="app-tab-close-some-irrelevant-random-id"
+              role="button"
+              tabindex="-1"
+            >
+              <i
+                class="Icon material focusable"
+                style="--size: 13px;"
+              >
+                <span
+                  class="icon"
+                  data-icon-name="close"
+                >
+                  close
+                </span>
+              </i>
+              <div>
+                Close (⌘W)
+              </div>
+            </span>
+          </div>
+          <div
+            id="DndDescribedBy-56"
+            style="display: none;"
+          >
+            
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+          </div>
+          <div
+            aria-atomic="true"
+            aria-live="assertive"
+            id="DndLiveRegion-56"
+            role="status"
+            style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+          />
+        </div>
+        <div
+          class="actions"
+        >
+          <button
+            aria-label="New Tab"
+            class="actionButton"
+            data-testid="tab-bar-new-tab"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="add"
+              >
+                add
+              </span>
+            </i>
+            <div>
+              New Tab (⌘T)
+            </div>
+          </button>
+          <button
+            aria-label="Toggle contextual tab filtering"
+            aria-pressed="false"
+            class="actionButton"
+            data-testid="tab-bar-contextual-filter"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 15px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="filter_list"
+              >
+                filter_list
+              </span>
+            </i>
+            <div>
+              Filter tabs by active context
+            </div>
+          </button>
+          <button
+            aria-label="All open tabs"
+            class="actionButton"
+            data-testid="tab-bar-all-tabs-menu"
+            id="app-tab-bar-all-tabs-trigger"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="expand_more"
+              >
+                expand_more
+              </span>
+            </i>
+            <div>
+              All open tabs
+            </div>
+          </button>
         </div>
       </div>
       <main>
@@ -4559,7 +5314,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="0"
           >
             <div
-              aria-describedby="DndDescribedBy-28"
+              aria-describedby="DndDescribedBy-57"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -4584,7 +5339,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="1"
           >
             <div
-              aria-describedby="DndDescribedBy-28"
+              aria-describedby="DndDescribedBy-57"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -4645,7 +5400,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="11"
           />
           <div
-            id="DndDescribedBy-28"
+            id="DndDescribedBy-57"
             style="display: none;"
           >
             
@@ -4657,7 +5412,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
           <div
             aria-atomic="true"
             aria-live="assertive"
-            id="DndLiveRegion-28"
+            id="DndLiveRegion-57"
             role="status"
             style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
           />
@@ -4788,6 +5543,157 @@ exports[`listing active helm repositories in preferences > when navigating to pr
           <div
             class="separator"
           />
+        </div>
+      </div>
+      <div
+        class="tabBar"
+        data-testid="app-tab-bar"
+      >
+        <div
+          aria-label="Open tabs"
+          class="tabList"
+          role="tablist"
+        >
+          <div
+            aria-describedby="DndDescribedBy-34"
+            aria-disabled="false"
+            aria-roledescription="sortable"
+            aria-selected="true"
+            class="tabItem active"
+            data-tab-active="true"
+            data-tab-ephemeral="true"
+            data-tab-pinned="false"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
+            role="tab"
+            style="transition: transform 0ms linear;"
+            tabindex="0"
+          >
+            <i
+              class="Icon tabIcon material focusable"
+              style="--size: 14px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="settings"
+              >
+                settings
+              </span>
+            </i>
+            <span
+              class="title ephemeral"
+            >
+              Preferences
+            </span>
+            <span
+              aria-label="Close Preferences"
+              class="closeButton"
+              data-testid="app-tab-close-some-irrelevant-random-id"
+              role="button"
+              tabindex="-1"
+            >
+              <i
+                class="Icon material focusable"
+                style="--size: 13px;"
+              >
+                <span
+                  class="icon"
+                  data-icon-name="close"
+                >
+                  close
+                </span>
+              </i>
+              <div>
+                Close (⌘W)
+              </div>
+            </span>
+          </div>
+          <div
+            id="DndDescribedBy-34"
+            style="display: none;"
+          >
+            
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+          </div>
+          <div
+            aria-atomic="true"
+            aria-live="assertive"
+            id="DndLiveRegion-34"
+            role="status"
+            style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+          />
+        </div>
+        <div
+          class="actions"
+        >
+          <button
+            aria-label="New Tab"
+            class="actionButton"
+            data-testid="tab-bar-new-tab"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="add"
+              >
+                add
+              </span>
+            </i>
+            <div>
+              New Tab (⌘T)
+            </div>
+          </button>
+          <button
+            aria-label="Toggle contextual tab filtering"
+            aria-pressed="false"
+            class="actionButton"
+            data-testid="tab-bar-contextual-filter"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 15px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="filter_list"
+              >
+                filter_list
+              </span>
+            </i>
+            <div>
+              Filter tabs by active context
+            </div>
+          </button>
+          <button
+            aria-label="All open tabs"
+            class="actionButton"
+            data-testid="tab-bar-all-tabs-menu"
+            id="app-tab-bar-all-tabs-trigger"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="expand_more"
+              >
+                expand_more
+              </span>
+            </i>
+            <div>
+              All open tabs
+            </div>
+          </button>
         </div>
       </div>
       <main>
@@ -5410,7 +6316,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="0"
           >
             <div
-              aria-describedby="DndDescribedBy-17"
+              aria-describedby="DndDescribedBy-35"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -5435,7 +6341,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="1"
           >
             <div
-              aria-describedby="DndDescribedBy-17"
+              aria-describedby="DndDescribedBy-35"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -5496,7 +6402,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="11"
           />
           <div
-            id="DndDescribedBy-17"
+            id="DndDescribedBy-35"
             style="display: none;"
           >
             
@@ -5508,7 +6414,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
           <div
             aria-atomic="true"
             aria-live="assertive"
-            id="DndLiveRegion-17"
+            id="DndLiveRegion-35"
             role="status"
             style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
           />
@@ -5639,6 +6545,157 @@ exports[`listing active helm repositories in preferences > when navigating to pr
           <div
             class="separator"
           />
+        </div>
+      </div>
+      <div
+        class="tabBar"
+        data-testid="app-tab-bar"
+      >
+        <div
+          aria-label="Open tabs"
+          class="tabList"
+          role="tablist"
+        >
+          <div
+            aria-describedby="DndDescribedBy-24"
+            aria-disabled="false"
+            aria-roledescription="sortable"
+            aria-selected="true"
+            class="tabItem active"
+            data-tab-active="true"
+            data-tab-ephemeral="true"
+            data-tab-pinned="false"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
+            role="tab"
+            style="transition: transform 0ms linear;"
+            tabindex="0"
+          >
+            <i
+              class="Icon tabIcon material focusable"
+              style="--size: 14px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="settings"
+              >
+                settings
+              </span>
+            </i>
+            <span
+              class="title ephemeral"
+            >
+              Preferences
+            </span>
+            <span
+              aria-label="Close Preferences"
+              class="closeButton"
+              data-testid="app-tab-close-some-irrelevant-random-id"
+              role="button"
+              tabindex="-1"
+            >
+              <i
+                class="Icon material focusable"
+                style="--size: 13px;"
+              >
+                <span
+                  class="icon"
+                  data-icon-name="close"
+                >
+                  close
+                </span>
+              </i>
+              <div>
+                Close (⌘W)
+              </div>
+            </span>
+          </div>
+          <div
+            id="DndDescribedBy-24"
+            style="display: none;"
+          >
+            
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+          </div>
+          <div
+            aria-atomic="true"
+            aria-live="assertive"
+            id="DndLiveRegion-24"
+            role="status"
+            style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+          />
+        </div>
+        <div
+          class="actions"
+        >
+          <button
+            aria-label="New Tab"
+            class="actionButton"
+            data-testid="tab-bar-new-tab"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="add"
+              >
+                add
+              </span>
+            </i>
+            <div>
+              New Tab (⌘T)
+            </div>
+          </button>
+          <button
+            aria-label="Toggle contextual tab filtering"
+            aria-pressed="false"
+            class="actionButton"
+            data-testid="tab-bar-contextual-filter"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 15px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="filter_list"
+              >
+                filter_list
+              </span>
+            </i>
+            <div>
+              Filter tabs by active context
+            </div>
+          </button>
+          <button
+            aria-label="All open tabs"
+            class="actionButton"
+            data-testid="tab-bar-all-tabs-menu"
+            id="app-tab-bar-all-tabs-trigger"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="expand_more"
+              >
+                expand_more
+              </span>
+            </i>
+            <div>
+              All open tabs
+            </div>
+          </button>
         </div>
       </div>
       <main>
@@ -6261,7 +7318,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="0"
           >
             <div
-              aria-describedby="DndDescribedBy-12"
+              aria-describedby="DndDescribedBy-25"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -6286,7 +7343,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="1"
           >
             <div
-              aria-describedby="DndDescribedBy-12"
+              aria-describedby="DndDescribedBy-25"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -6347,7 +7404,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="11"
           />
           <div
-            id="DndDescribedBy-12"
+            id="DndDescribedBy-25"
             style="display: none;"
           >
             
@@ -6359,7 +7416,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
           <div
             aria-atomic="true"
             aria-live="assertive"
-            id="DndLiveRegion-12"
+            id="DndLiveRegion-25"
             role="status"
             style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
           />
@@ -6490,6 +7547,157 @@ exports[`listing active helm repositories in preferences > when navigating to pr
           <div
             class="separator"
           />
+        </div>
+      </div>
+      <div
+        class="tabBar"
+        data-testid="app-tab-bar"
+      >
+        <div
+          aria-label="Open tabs"
+          class="tabList"
+          role="tablist"
+        >
+          <div
+            aria-describedby="DndDescribedBy-14"
+            aria-disabled="false"
+            aria-roledescription="sortable"
+            aria-selected="true"
+            class="tabItem active"
+            data-tab-active="true"
+            data-tab-ephemeral="true"
+            data-tab-pinned="false"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
+            role="tab"
+            style="transition: transform 0ms linear;"
+            tabindex="0"
+          >
+            <i
+              class="Icon tabIcon material focusable"
+              style="--size: 14px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="settings"
+              >
+                settings
+              </span>
+            </i>
+            <span
+              class="title ephemeral"
+            >
+              Preferences
+            </span>
+            <span
+              aria-label="Close Preferences"
+              class="closeButton"
+              data-testid="app-tab-close-some-irrelevant-random-id"
+              role="button"
+              tabindex="-1"
+            >
+              <i
+                class="Icon material focusable"
+                style="--size: 13px;"
+              >
+                <span
+                  class="icon"
+                  data-icon-name="close"
+                >
+                  close
+                </span>
+              </i>
+              <div>
+                Close (⌘W)
+              </div>
+            </span>
+          </div>
+          <div
+            id="DndDescribedBy-14"
+            style="display: none;"
+          >
+            
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+          </div>
+          <div
+            aria-atomic="true"
+            aria-live="assertive"
+            id="DndLiveRegion-14"
+            role="status"
+            style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+          />
+        </div>
+        <div
+          class="actions"
+        >
+          <button
+            aria-label="New Tab"
+            class="actionButton"
+            data-testid="tab-bar-new-tab"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="add"
+              >
+                add
+              </span>
+            </i>
+            <div>
+              New Tab (⌘T)
+            </div>
+          </button>
+          <button
+            aria-label="Toggle contextual tab filtering"
+            aria-pressed="false"
+            class="actionButton"
+            data-testid="tab-bar-contextual-filter"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 15px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="filter_list"
+              >
+                filter_list
+              </span>
+            </i>
+            <div>
+              Filter tabs by active context
+            </div>
+          </button>
+          <button
+            aria-label="All open tabs"
+            class="actionButton"
+            data-testid="tab-bar-all-tabs-menu"
+            id="app-tab-bar-all-tabs-trigger"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="expand_more"
+              >
+                expand_more
+              </span>
+            </i>
+            <div>
+              All open tabs
+            </div>
+          </button>
         </div>
       </div>
       <main>
@@ -7112,7 +8320,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="0"
           >
             <div
-              aria-describedby="DndDescribedBy-7"
+              aria-describedby="DndDescribedBy-15"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -7137,7 +8345,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="1"
           >
             <div
-              aria-describedby="DndDescribedBy-7"
+              aria-describedby="DndDescribedBy-15"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -7198,7 +8406,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
             index="11"
           />
           <div
-            id="DndDescribedBy-7"
+            id="DndDescribedBy-15"
             style="display: none;"
           >
             
@@ -7210,7 +8418,7 @@ exports[`listing active helm repositories in preferences > when navigating to pr
           <div
             aria-atomic="true"
             aria-live="assertive"
-            id="DndLiveRegion-7"
+            id="DndLiveRegion-15"
             role="status"
             style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
           />

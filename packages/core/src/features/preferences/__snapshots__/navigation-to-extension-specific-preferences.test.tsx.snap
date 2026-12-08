@@ -72,6 +72,156 @@ exports[`preferences - navigation to extension specific preferences > given in p
           />
         </div>
       </div>
+      <div
+        class="tabBar"
+        data-testid="app-tab-bar"
+      >
+        <div
+          aria-label="Open tabs"
+          class="tabList"
+          role="tablist"
+        >
+          <div
+            aria-describedby="DndDescribedBy-36"
+            aria-disabled="false"
+            aria-roledescription="sortable"
+            aria-selected="true"
+            class="tabItem active"
+            data-tab-active="true"
+            data-tab-ephemeral="true"
+            data-tab-pinned="false"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
+            role="tab"
+            tabindex="0"
+          >
+            <i
+              class="Icon tabIcon material focusable"
+              style="--size: 14px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="settings"
+              >
+                settings
+              </span>
+            </i>
+            <span
+              class="title ephemeral"
+            >
+              Preferences
+            </span>
+            <span
+              aria-label="Close Preferences"
+              class="closeButton"
+              data-testid="app-tab-close-some-irrelevant-random-id"
+              role="button"
+              tabindex="-1"
+            >
+              <i
+                class="Icon material focusable"
+                style="--size: 13px;"
+              >
+                <span
+                  class="icon"
+                  data-icon-name="close"
+                >
+                  close
+                </span>
+              </i>
+              <div>
+                Close (⌘W)
+              </div>
+            </span>
+          </div>
+          <div
+            id="DndDescribedBy-36"
+            style="display: none;"
+          >
+            
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+          </div>
+          <div
+            aria-atomic="true"
+            aria-live="assertive"
+            id="DndLiveRegion-36"
+            role="status"
+            style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+          />
+        </div>
+        <div
+          class="actions"
+        >
+          <button
+            aria-label="New Tab"
+            class="actionButton"
+            data-testid="tab-bar-new-tab"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="add"
+              >
+                add
+              </span>
+            </i>
+            <div>
+              New Tab (⌘T)
+            </div>
+          </button>
+          <button
+            aria-label="Toggle contextual tab filtering"
+            aria-pressed="false"
+            class="actionButton"
+            data-testid="tab-bar-contextual-filter"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 15px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="filter_list"
+              >
+                filter_list
+              </span>
+            </i>
+            <div>
+              Filter tabs by active context
+            </div>
+          </button>
+          <button
+            aria-label="All open tabs"
+            class="actionButton"
+            data-testid="tab-bar-all-tabs-menu"
+            id="app-tab-bar-all-tabs-trigger"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="expand_more"
+              >
+                expand_more
+              </span>
+            </i>
+            <div>
+              All open tabs
+            </div>
+          </button>
+        </div>
+      </div>
       <main>
         <div
           id="lens-views"
@@ -321,6 +471,48 @@ exports[`preferences - navigation to extension specific preferences > given in p
                   class="HorizontalLine size-xl"
                 />
                 <div
+                  data-preference-item-test="tabs"
+                >
+                  <section
+                    id="tabs"
+                  >
+                    <div
+                      class="SubTitle"
+                    >
+                      Tabs
+                       
+                    </div>
+                    <div
+                      class="flex flex-col gap-3"
+                    >
+                      <label
+                        class="Switch"
+                        data-testid="switch"
+                      >
+                        Show tab bar for switching between cluster views and pages
+                        <input
+                          checked=""
+                          role="switch"
+                          type="checkbox"
+                        />
+                      </label>
+                      <label
+                        class="Switch"
+                        data-testid="switch"
+                      >
+                        Contextual tab filtering (show only tabs for the active cluster or context)
+                        <input
+                          role="switch"
+                          type="checkbox"
+                        />
+                      </label>
+                    </div>
+                  </section>
+                </div>
+                <div
+                  class="HorizontalLine size-xl"
+                />
+                <div
                   data-preference-item-test="sidebar-menu"
                 >
                   <section
@@ -488,7 +680,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
             index="0"
           >
             <div
-              aria-describedby="DndDescribedBy-18"
+              aria-describedby="DndDescribedBy-37"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -513,7 +705,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
             index="1"
           >
             <div
-              aria-describedby="DndDescribedBy-18"
+              aria-describedby="DndDescribedBy-37"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -574,7 +766,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
             index="11"
           />
           <div
-            id="DndDescribedBy-18"
+            id="DndDescribedBy-37"
             style="display: none;"
           >
             
@@ -586,7 +778,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           <div
             aria-atomic="true"
             aria-live="assertive"
-            id="DndLiveRegion-18"
+            id="DndLiveRegion-37"
             role="status"
             style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
           />
@@ -716,6 +908,156 @@ exports[`preferences - navigation to extension specific preferences > given in p
         <div
           class="separator"
         />
+      </div>
+    </div>
+    <div
+      class="tabBar"
+      data-testid="app-tab-bar"
+    >
+      <div
+        aria-label="Open tabs"
+        class="tabList"
+        role="tablist"
+      >
+        <div
+          aria-describedby="DndDescribedBy-42"
+          aria-disabled="false"
+          aria-roledescription="sortable"
+          aria-selected="true"
+          class="tabItem active"
+          data-tab-active="true"
+          data-tab-ephemeral="true"
+          data-tab-pinned="false"
+          data-testid="app-tab-some-irrelevant-random-id"
+          id="app-tab-some-irrelevant-random-id"
+          role="tab"
+          tabindex="0"
+        >
+          <i
+            class="Icon tabIcon material focusable"
+            style="--size: 14px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="settings"
+            >
+              settings
+            </span>
+          </i>
+          <span
+            class="title ephemeral"
+          >
+            Preferences
+          </span>
+          <span
+            aria-label="Close Preferences"
+            class="closeButton"
+            data-testid="app-tab-close-some-irrelevant-random-id"
+            role="button"
+            tabindex="-1"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 13px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="close"
+              >
+                close
+              </span>
+            </i>
+            <div>
+              Close (⌘W)
+            </div>
+          </span>
+        </div>
+        <div
+          id="DndDescribedBy-42"
+          style="display: none;"
+        >
+          
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+        </div>
+        <div
+          aria-atomic="true"
+          aria-live="assertive"
+          id="DndLiveRegion-42"
+          role="status"
+          style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+        />
+      </div>
+      <div
+        class="actions"
+      >
+        <button
+          aria-label="New Tab"
+          class="actionButton"
+          data-testid="tab-bar-new-tab"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="add"
+            >
+              add
+            </span>
+          </i>
+          <div>
+            New Tab (⌘T)
+          </div>
+        </button>
+        <button
+          aria-label="Toggle contextual tab filtering"
+          aria-pressed="false"
+          class="actionButton"
+          data-testid="tab-bar-contextual-filter"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 15px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="filter_list"
+            >
+              filter_list
+            </span>
+          </i>
+          <div>
+            Filter tabs by active context
+          </div>
+        </button>
+        <button
+          aria-label="All open tabs"
+          class="actionButton"
+          data-testid="tab-bar-all-tabs-menu"
+          id="app-tab-bar-all-tabs-trigger"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="expand_more"
+            >
+              expand_more
+            </span>
+          </i>
+          <div>
+            All open tabs
+          </div>
+        </button>
       </div>
     </div>
     <main>
@@ -962,7 +1304,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="0"
         >
           <div
-            aria-describedby="DndDescribedBy-21"
+            aria-describedby="DndDescribedBy-43"
             aria-disabled="false"
             aria-roledescription="draggable"
             role="button"
@@ -987,7 +1329,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="1"
         >
           <div
-            aria-describedby="DndDescribedBy-21"
+            aria-describedby="DndDescribedBy-43"
             aria-disabled="false"
             aria-roledescription="draggable"
             role="button"
@@ -1048,7 +1390,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="11"
         />
         <div
-          id="DndDescribedBy-21"
+          id="DndDescribedBy-43"
           style="display: none;"
         >
           
@@ -1060,7 +1402,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
         <div
           aria-atomic="true"
           aria-live="assertive"
-          id="DndLiveRegion-21"
+          id="DndLiveRegion-43"
           role="status"
           style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
         />
@@ -1189,6 +1531,156 @@ exports[`preferences - navigation to extension specific preferences > given in p
         <div
           class="separator"
         />
+      </div>
+    </div>
+    <div
+      class="tabBar"
+      data-testid="app-tab-bar"
+    >
+      <div
+        aria-label="Open tabs"
+        class="tabList"
+        role="tablist"
+      >
+        <div
+          aria-describedby="DndDescribedBy-54"
+          aria-disabled="false"
+          aria-roledescription="sortable"
+          aria-selected="true"
+          class="tabItem active"
+          data-tab-active="true"
+          data-tab-ephemeral="true"
+          data-tab-pinned="false"
+          data-testid="app-tab-some-irrelevant-random-id"
+          id="app-tab-some-irrelevant-random-id"
+          role="tab"
+          tabindex="0"
+        >
+          <i
+            class="Icon tabIcon material focusable"
+            style="--size: 14px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="settings"
+            >
+              settings
+            </span>
+          </i>
+          <span
+            class="title ephemeral"
+          >
+            Preferences
+          </span>
+          <span
+            aria-label="Close Preferences"
+            class="closeButton"
+            data-testid="app-tab-close-some-irrelevant-random-id"
+            role="button"
+            tabindex="-1"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 13px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="close"
+              >
+                close
+              </span>
+            </i>
+            <div>
+              Close (⌘W)
+            </div>
+          </span>
+        </div>
+        <div
+          id="DndDescribedBy-54"
+          style="display: none;"
+        >
+          
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+        </div>
+        <div
+          aria-atomic="true"
+          aria-live="assertive"
+          id="DndLiveRegion-54"
+          role="status"
+          style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+        />
+      </div>
+      <div
+        class="actions"
+      >
+        <button
+          aria-label="New Tab"
+          class="actionButton"
+          data-testid="tab-bar-new-tab"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="add"
+            >
+              add
+            </span>
+          </i>
+          <div>
+            New Tab (⌘T)
+          </div>
+        </button>
+        <button
+          aria-label="Toggle contextual tab filtering"
+          aria-pressed="false"
+          class="actionButton"
+          data-testid="tab-bar-contextual-filter"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 15px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="filter_list"
+            >
+              filter_list
+            </span>
+          </i>
+          <div>
+            Filter tabs by active context
+          </div>
+        </button>
+        <button
+          aria-label="All open tabs"
+          class="actionButton"
+          data-testid="tab-bar-all-tabs-menu"
+          id="app-tab-bar-all-tabs-trigger"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="expand_more"
+            >
+              expand_more
+            </span>
+          </i>
+          <div>
+            All open tabs
+          </div>
+        </button>
       </div>
     </div>
     <main>
@@ -1447,7 +1939,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="0"
         >
           <div
-            aria-describedby="DndDescribedBy-27"
+            aria-describedby="DndDescribedBy-55"
             aria-disabled="false"
             aria-roledescription="draggable"
             role="button"
@@ -1472,7 +1964,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="1"
         >
           <div
-            aria-describedby="DndDescribedBy-27"
+            aria-describedby="DndDescribedBy-55"
             aria-disabled="false"
             aria-roledescription="draggable"
             role="button"
@@ -1533,7 +2025,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="11"
         />
         <div
-          id="DndDescribedBy-27"
+          id="DndDescribedBy-55"
           style="display: none;"
         >
           
@@ -1545,7 +2037,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
         <div
           aria-atomic="true"
           aria-live="assertive"
-          id="DndLiveRegion-27"
+          id="DndLiveRegion-55"
           role="status"
           style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
         />
@@ -1674,6 +2166,156 @@ exports[`preferences - navigation to extension specific preferences > given in p
         <div
           class="separator"
         />
+      </div>
+    </div>
+    <div
+      class="tabBar"
+      data-testid="app-tab-bar"
+    >
+      <div
+        aria-label="Open tabs"
+        class="tabList"
+        role="tablist"
+      >
+        <div
+          aria-describedby="DndDescribedBy-58"
+          aria-disabled="false"
+          aria-roledescription="sortable"
+          aria-selected="true"
+          class="tabItem active"
+          data-tab-active="true"
+          data-tab-ephemeral="true"
+          data-tab-pinned="false"
+          data-testid="app-tab-some-irrelevant-random-id"
+          id="app-tab-some-irrelevant-random-id"
+          role="tab"
+          tabindex="0"
+        >
+          <i
+            class="Icon tabIcon material focusable"
+            style="--size: 14px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="settings"
+            >
+              settings
+            </span>
+          </i>
+          <span
+            class="title ephemeral"
+          >
+            Preferences
+          </span>
+          <span
+            aria-label="Close Preferences"
+            class="closeButton"
+            data-testid="app-tab-close-some-irrelevant-random-id"
+            role="button"
+            tabindex="-1"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 13px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="close"
+              >
+                close
+              </span>
+            </i>
+            <div>
+              Close (⌘W)
+            </div>
+          </span>
+        </div>
+        <div
+          id="DndDescribedBy-58"
+          style="display: none;"
+        >
+          
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+        </div>
+        <div
+          aria-atomic="true"
+          aria-live="assertive"
+          id="DndLiveRegion-58"
+          role="status"
+          style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+        />
+      </div>
+      <div
+        class="actions"
+      >
+        <button
+          aria-label="New Tab"
+          class="actionButton"
+          data-testid="tab-bar-new-tab"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="add"
+            >
+              add
+            </span>
+          </i>
+          <div>
+            New Tab (⌘T)
+          </div>
+        </button>
+        <button
+          aria-label="Toggle contextual tab filtering"
+          aria-pressed="false"
+          class="actionButton"
+          data-testid="tab-bar-contextual-filter"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 15px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="filter_list"
+            >
+              filter_list
+            </span>
+          </i>
+          <div>
+            Filter tabs by active context
+          </div>
+        </button>
+        <button
+          aria-label="All open tabs"
+          class="actionButton"
+          data-testid="tab-bar-all-tabs-menu"
+          id="app-tab-bar-all-tabs-trigger"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="expand_more"
+            >
+              expand_more
+            </span>
+          </i>
+          <div>
+            All open tabs
+          </div>
+        </button>
       </div>
     </div>
     <main>
@@ -1932,7 +2574,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="0"
         >
           <div
-            aria-describedby="DndDescribedBy-29"
+            aria-describedby="DndDescribedBy-59"
             aria-disabled="false"
             aria-roledescription="draggable"
             role="button"
@@ -1957,7 +2599,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="1"
         >
           <div
-            aria-describedby="DndDescribedBy-29"
+            aria-describedby="DndDescribedBy-59"
             aria-disabled="false"
             aria-roledescription="draggable"
             role="button"
@@ -2018,7 +2660,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="11"
         />
         <div
-          id="DndDescribedBy-29"
+          id="DndDescribedBy-59"
           style="display: none;"
         >
           
@@ -2030,7 +2672,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
         <div
           aria-atomic="true"
           aria-live="assertive"
-          id="DndLiveRegion-29"
+          id="DndLiveRegion-59"
           role="status"
           style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
         />
@@ -2159,6 +2801,156 @@ exports[`preferences - navigation to extension specific preferences > given in p
         <div
           class="separator"
         />
+      </div>
+    </div>
+    <div
+      class="tabBar"
+      data-testid="app-tab-bar"
+    >
+      <div
+        aria-label="Open tabs"
+        class="tabList"
+        role="tablist"
+      >
+        <div
+          aria-describedby="DndDescribedBy-6"
+          aria-disabled="false"
+          aria-roledescription="sortable"
+          aria-selected="true"
+          class="tabItem active"
+          data-tab-active="true"
+          data-tab-ephemeral="true"
+          data-tab-pinned="false"
+          data-testid="app-tab-some-irrelevant-random-id"
+          id="app-tab-some-irrelevant-random-id"
+          role="tab"
+          tabindex="0"
+        >
+          <i
+            class="Icon tabIcon material focusable"
+            style="--size: 14px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="settings"
+            >
+              settings
+            </span>
+          </i>
+          <span
+            class="title ephemeral"
+          >
+            Preferences
+          </span>
+          <span
+            aria-label="Close Preferences"
+            class="closeButton"
+            data-testid="app-tab-close-some-irrelevant-random-id"
+            role="button"
+            tabindex="-1"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 13px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="close"
+              >
+                close
+              </span>
+            </i>
+            <div>
+              Close (⌘W)
+            </div>
+          </span>
+        </div>
+        <div
+          id="DndDescribedBy-6"
+          style="display: none;"
+        >
+          
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+        </div>
+        <div
+          aria-atomic="true"
+          aria-live="assertive"
+          id="DndLiveRegion-6"
+          role="status"
+          style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+        />
+      </div>
+      <div
+        class="actions"
+      >
+        <button
+          aria-label="New Tab"
+          class="actionButton"
+          data-testid="tab-bar-new-tab"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="add"
+            >
+              add
+            </span>
+          </i>
+          <div>
+            New Tab (⌘T)
+          </div>
+        </button>
+        <button
+          aria-label="Toggle contextual tab filtering"
+          aria-pressed="false"
+          class="actionButton"
+          data-testid="tab-bar-contextual-filter"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 15px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="filter_list"
+            >
+              filter_list
+            </span>
+          </i>
+          <div>
+            Filter tabs by active context
+          </div>
+        </button>
+        <button
+          aria-label="All open tabs"
+          class="actionButton"
+          data-testid="tab-bar-all-tabs-menu"
+          id="app-tab-bar-all-tabs-trigger"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="expand_more"
+            >
+              expand_more
+            </span>
+          </i>
+          <div>
+            All open tabs
+          </div>
+        </button>
       </div>
     </div>
     <main>
@@ -2417,7 +3209,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="0"
         >
           <div
-            aria-describedby="DndDescribedBy-3"
+            aria-describedby="DndDescribedBy-7"
             aria-disabled="false"
             aria-roledescription="draggable"
             role="button"
@@ -2442,7 +3234,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="1"
         >
           <div
-            aria-describedby="DndDescribedBy-3"
+            aria-describedby="DndDescribedBy-7"
             aria-disabled="false"
             aria-roledescription="draggable"
             role="button"
@@ -2503,7 +3295,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="11"
         />
         <div
-          id="DndDescribedBy-3"
+          id="DndDescribedBy-7"
           style="display: none;"
         >
           
@@ -2515,7 +3307,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
         <div
           aria-atomic="true"
           aria-live="assertive"
-          id="DndLiveRegion-3"
+          id="DndLiveRegion-7"
           role="status"
           style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
         />
@@ -2644,6 +3436,156 @@ exports[`preferences - navigation to extension specific preferences > given in p
         <div
           class="separator"
         />
+      </div>
+    </div>
+    <div
+      class="tabBar"
+      data-testid="app-tab-bar"
+    >
+      <div
+        aria-label="Open tabs"
+        class="tabList"
+        role="tablist"
+      >
+        <div
+          aria-describedby="DndDescribedBy-0"
+          aria-disabled="false"
+          aria-roledescription="sortable"
+          aria-selected="true"
+          class="tabItem active"
+          data-tab-active="true"
+          data-tab-ephemeral="true"
+          data-tab-pinned="false"
+          data-testid="app-tab-some-irrelevant-random-id"
+          id="app-tab-some-irrelevant-random-id"
+          role="tab"
+          tabindex="0"
+        >
+          <i
+            class="Icon tabIcon material focusable"
+            style="--size: 14px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="settings"
+            >
+              settings
+            </span>
+          </i>
+          <span
+            class="title ephemeral"
+          >
+            Preferences
+          </span>
+          <span
+            aria-label="Close Preferences"
+            class="closeButton"
+            data-testid="app-tab-close-some-irrelevant-random-id"
+            role="button"
+            tabindex="-1"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 13px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="close"
+              >
+                close
+              </span>
+            </i>
+            <div>
+              Close (⌘W)
+            </div>
+          </span>
+        </div>
+        <div
+          id="DndDescribedBy-0"
+          style="display: none;"
+        >
+          
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+        </div>
+        <div
+          aria-atomic="true"
+          aria-live="assertive"
+          id="DndLiveRegion-0"
+          role="status"
+          style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+        />
+      </div>
+      <div
+        class="actions"
+      >
+        <button
+          aria-label="New Tab"
+          class="actionButton"
+          data-testid="tab-bar-new-tab"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="add"
+            >
+              add
+            </span>
+          </i>
+          <div>
+            New Tab (⌘T)
+          </div>
+        </button>
+        <button
+          aria-label="Toggle contextual tab filtering"
+          aria-pressed="false"
+          class="actionButton"
+          data-testid="tab-bar-contextual-filter"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 15px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="filter_list"
+            >
+              filter_list
+            </span>
+          </i>
+          <div>
+            Filter tabs by active context
+          </div>
+        </button>
+        <button
+          aria-label="All open tabs"
+          class="actionButton"
+          data-testid="tab-bar-all-tabs-menu"
+          id="app-tab-bar-all-tabs-trigger"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="expand_more"
+            >
+              expand_more
+            </span>
+          </i>
+          <div>
+            All open tabs
+          </div>
+        </button>
       </div>
     </div>
     <main>
@@ -2883,6 +3825,48 @@ exports[`preferences - navigation to extension specific preferences > given in p
                 class="HorizontalLine size-xl"
               />
               <div
+                data-preference-item-test="tabs"
+              >
+                <section
+                  id="tabs"
+                >
+                  <div
+                    class="SubTitle"
+                  >
+                    Tabs
+                     
+                  </div>
+                  <div
+                    class="flex flex-col gap-3"
+                  >
+                    <label
+                      class="Switch"
+                      data-testid="switch"
+                    >
+                      Show tab bar for switching between cluster views and pages
+                      <input
+                        checked=""
+                        role="switch"
+                        type="checkbox"
+                      />
+                    </label>
+                    <label
+                      class="Switch"
+                      data-testid="switch"
+                    >
+                      Contextual tab filtering (show only tabs for the active cluster or context)
+                      <input
+                        role="switch"
+                        type="checkbox"
+                      />
+                    </label>
+                  </div>
+                </section>
+              </div>
+              <div
+                class="HorizontalLine size-xl"
+              />
+              <div
                 data-preference-item-test="sidebar-menu"
               >
                 <section
@@ -3050,7 +4034,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="0"
         >
           <div
-            aria-describedby="DndDescribedBy-0"
+            aria-describedby="DndDescribedBy-1"
             aria-disabled="false"
             aria-roledescription="draggable"
             role="button"
@@ -3075,7 +4059,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="1"
         >
           <div
-            aria-describedby="DndDescribedBy-0"
+            aria-describedby="DndDescribedBy-1"
             aria-disabled="false"
             aria-roledescription="draggable"
             role="button"
@@ -3136,7 +4120,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="11"
         />
         <div
-          id="DndDescribedBy-0"
+          id="DndDescribedBy-1"
           style="display: none;"
         >
           
@@ -3148,7 +4132,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
         <div
           aria-atomic="true"
           aria-live="assertive"
-          id="DndLiveRegion-0"
+          id="DndLiveRegion-1"
           role="status"
           style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
         />
@@ -3277,6 +4261,156 @@ exports[`preferences - navigation to extension specific preferences > given in p
         <div
           class="separator"
         />
+      </div>
+    </div>
+    <div
+      class="tabBar"
+      data-testid="app-tab-bar"
+    >
+      <div
+        aria-label="Open tabs"
+        class="tabList"
+        role="tablist"
+      >
+        <div
+          aria-describedby="DndDescribedBy-16"
+          aria-disabled="false"
+          aria-roledescription="sortable"
+          aria-selected="true"
+          class="tabItem active"
+          data-tab-active="true"
+          data-tab-ephemeral="true"
+          data-tab-pinned="false"
+          data-testid="app-tab-some-irrelevant-random-id"
+          id="app-tab-some-irrelevant-random-id"
+          role="tab"
+          tabindex="0"
+        >
+          <i
+            class="Icon tabIcon material focusable"
+            style="--size: 14px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="settings"
+            >
+              settings
+            </span>
+          </i>
+          <span
+            class="title ephemeral"
+          >
+            Preferences
+          </span>
+          <span
+            aria-label="Close Preferences"
+            class="closeButton"
+            data-testid="app-tab-close-some-irrelevant-random-id"
+            role="button"
+            tabindex="-1"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 13px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="close"
+              >
+                close
+              </span>
+            </i>
+            <div>
+              Close (⌘W)
+            </div>
+          </span>
+        </div>
+        <div
+          id="DndDescribedBy-16"
+          style="display: none;"
+        >
+          
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+        </div>
+        <div
+          aria-atomic="true"
+          aria-live="assertive"
+          id="DndLiveRegion-16"
+          role="status"
+          style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+        />
+      </div>
+      <div
+        class="actions"
+      >
+        <button
+          aria-label="New Tab"
+          class="actionButton"
+          data-testid="tab-bar-new-tab"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="add"
+            >
+              add
+            </span>
+          </i>
+          <div>
+            New Tab (⌘T)
+          </div>
+        </button>
+        <button
+          aria-label="Toggle contextual tab filtering"
+          aria-pressed="false"
+          class="actionButton"
+          data-testid="tab-bar-contextual-filter"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 15px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="filter_list"
+            >
+              filter_list
+            </span>
+          </i>
+          <div>
+            Filter tabs by active context
+          </div>
+        </button>
+        <button
+          aria-label="All open tabs"
+          class="actionButton"
+          data-testid="tab-bar-all-tabs-menu"
+          id="app-tab-bar-all-tabs-trigger"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="expand_more"
+            >
+              expand_more
+            </span>
+          </i>
+          <div>
+            All open tabs
+          </div>
+        </button>
       </div>
     </div>
     <main>
@@ -3528,6 +4662,48 @@ exports[`preferences - navigation to extension specific preferences > given in p
                 class="HorizontalLine size-xl"
               />
               <div
+                data-preference-item-test="tabs"
+              >
+                <section
+                  id="tabs"
+                >
+                  <div
+                    class="SubTitle"
+                  >
+                    Tabs
+                     
+                  </div>
+                  <div
+                    class="flex flex-col gap-3"
+                  >
+                    <label
+                      class="Switch"
+                      data-testid="switch"
+                    >
+                      Show tab bar for switching between cluster views and pages
+                      <input
+                        checked=""
+                        role="switch"
+                        type="checkbox"
+                      />
+                    </label>
+                    <label
+                      class="Switch"
+                      data-testid="switch"
+                    >
+                      Contextual tab filtering (show only tabs for the active cluster or context)
+                      <input
+                        role="switch"
+                        type="checkbox"
+                      />
+                    </label>
+                  </div>
+                </section>
+              </div>
+              <div
+                class="HorizontalLine size-xl"
+              />
+              <div
                 data-preference-item-test="sidebar-menu"
               >
                 <section
@@ -3695,7 +4871,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="0"
         >
           <div
-            aria-describedby="DndDescribedBy-8"
+            aria-describedby="DndDescribedBy-17"
             aria-disabled="false"
             aria-roledescription="draggable"
             role="button"
@@ -3720,7 +4896,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="1"
         >
           <div
-            aria-describedby="DndDescribedBy-8"
+            aria-describedby="DndDescribedBy-17"
             aria-disabled="false"
             aria-roledescription="draggable"
             role="button"
@@ -3781,7 +4957,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="11"
         />
         <div
-          id="DndDescribedBy-8"
+          id="DndDescribedBy-17"
           style="display: none;"
         >
           
@@ -3793,7 +4969,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
         <div
           aria-atomic="true"
           aria-live="assertive"
-          id="DndLiveRegion-8"
+          id="DndLiveRegion-17"
           role="status"
           style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
         />
@@ -3922,6 +5098,156 @@ exports[`preferences - navigation to extension specific preferences > given in p
         <div
           class="separator"
         />
+      </div>
+    </div>
+    <div
+      class="tabBar"
+      data-testid="app-tab-bar"
+    >
+      <div
+        aria-label="Open tabs"
+        class="tabList"
+        role="tablist"
+      >
+        <div
+          aria-describedby="DndDescribedBy-20"
+          aria-disabled="false"
+          aria-roledescription="sortable"
+          aria-selected="true"
+          class="tabItem active"
+          data-tab-active="true"
+          data-tab-ephemeral="true"
+          data-tab-pinned="false"
+          data-testid="app-tab-some-irrelevant-random-id"
+          id="app-tab-some-irrelevant-random-id"
+          role="tab"
+          tabindex="0"
+        >
+          <i
+            class="Icon tabIcon material focusable"
+            style="--size: 14px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="settings"
+            >
+              settings
+            </span>
+          </i>
+          <span
+            class="title ephemeral"
+          >
+            Preferences
+          </span>
+          <span
+            aria-label="Close Preferences"
+            class="closeButton"
+            data-testid="app-tab-close-some-irrelevant-random-id"
+            role="button"
+            tabindex="-1"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 13px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="close"
+              >
+                close
+              </span>
+            </i>
+            <div>
+              Close (⌘W)
+            </div>
+          </span>
+        </div>
+        <div
+          id="DndDescribedBy-20"
+          style="display: none;"
+        >
+          
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+        </div>
+        <div
+          aria-atomic="true"
+          aria-live="assertive"
+          id="DndLiveRegion-20"
+          role="status"
+          style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+        />
+      </div>
+      <div
+        class="actions"
+      >
+        <button
+          aria-label="New Tab"
+          class="actionButton"
+          data-testid="tab-bar-new-tab"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="add"
+            >
+              add
+            </span>
+          </i>
+          <div>
+            New Tab (⌘T)
+          </div>
+        </button>
+        <button
+          aria-label="Toggle contextual tab filtering"
+          aria-pressed="false"
+          class="actionButton"
+          data-testid="tab-bar-contextual-filter"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 15px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="filter_list"
+            >
+              filter_list
+            </span>
+          </i>
+          <div>
+            Filter tabs by active context
+          </div>
+        </button>
+        <button
+          aria-label="All open tabs"
+          class="actionButton"
+          data-testid="tab-bar-all-tabs-menu"
+          id="app-tab-bar-all-tabs-trigger"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="expand_more"
+            >
+              expand_more
+            </span>
+          </i>
+          <div>
+            All open tabs
+          </div>
+        </button>
       </div>
     </div>
     <main>
@@ -4168,7 +5494,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="0"
         >
           <div
-            aria-describedby="DndDescribedBy-10"
+            aria-describedby="DndDescribedBy-21"
             aria-disabled="false"
             aria-roledescription="draggable"
             role="button"
@@ -4193,7 +5519,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="1"
         >
           <div
-            aria-describedby="DndDescribedBy-10"
+            aria-describedby="DndDescribedBy-21"
             aria-disabled="false"
             aria-roledescription="draggable"
             role="button"
@@ -4254,7 +5580,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           index="11"
         />
         <div
-          id="DndDescribedBy-10"
+          id="DndDescribedBy-21"
           style="display: none;"
         >
           
@@ -4266,7 +5592,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
         <div
           aria-atomic="true"
           aria-live="assertive"
-          id="DndLiveRegion-10"
+          id="DndLiveRegion-21"
           role="status"
           style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
         />
@@ -4396,6 +5722,156 @@ exports[`preferences - navigation to extension specific preferences > given in p
           <div
             class="separator"
           />
+        </div>
+      </div>
+      <div
+        class="tabBar"
+        data-testid="app-tab-bar"
+      >
+        <div
+          aria-label="Open tabs"
+          class="tabList"
+          role="tablist"
+        >
+          <div
+            aria-describedby="DndDescribedBy-28"
+            aria-disabled="false"
+            aria-roledescription="sortable"
+            aria-selected="true"
+            class="tabItem active"
+            data-tab-active="true"
+            data-tab-ephemeral="true"
+            data-tab-pinned="false"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
+            role="tab"
+            tabindex="0"
+          >
+            <i
+              class="Icon tabIcon material focusable"
+              style="--size: 14px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="settings"
+              >
+                settings
+              </span>
+            </i>
+            <span
+              class="title ephemeral"
+            >
+              Preferences
+            </span>
+            <span
+              aria-label="Close Preferences"
+              class="closeButton"
+              data-testid="app-tab-close-some-irrelevant-random-id"
+              role="button"
+              tabindex="-1"
+            >
+              <i
+                class="Icon material focusable"
+                style="--size: 13px;"
+              >
+                <span
+                  class="icon"
+                  data-icon-name="close"
+                >
+                  close
+                </span>
+              </i>
+              <div>
+                Close (⌘W)
+              </div>
+            </span>
+          </div>
+          <div
+            id="DndDescribedBy-28"
+            style="display: none;"
+          >
+            
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+          </div>
+          <div
+            aria-atomic="true"
+            aria-live="assertive"
+            id="DndLiveRegion-28"
+            role="status"
+            style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+          />
+        </div>
+        <div
+          class="actions"
+        >
+          <button
+            aria-label="New Tab"
+            class="actionButton"
+            data-testid="tab-bar-new-tab"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="add"
+              >
+                add
+              </span>
+            </i>
+            <div>
+              New Tab (⌘T)
+            </div>
+          </button>
+          <button
+            aria-label="Toggle contextual tab filtering"
+            aria-pressed="false"
+            class="actionButton"
+            data-testid="tab-bar-contextual-filter"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 15px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="filter_list"
+              >
+                filter_list
+              </span>
+            </i>
+            <div>
+              Filter tabs by active context
+            </div>
+          </button>
+          <button
+            aria-label="All open tabs"
+            class="actionButton"
+            data-testid="tab-bar-all-tabs-menu"
+            id="app-tab-bar-all-tabs-trigger"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="expand_more"
+              >
+                expand_more
+              </span>
+            </i>
+            <div>
+              All open tabs
+            </div>
+          </button>
         </div>
       </div>
       <main>
@@ -4598,7 +6074,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
             index="0"
           >
             <div
-              aria-describedby="DndDescribedBy-14"
+              aria-describedby="DndDescribedBy-29"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -4623,7 +6099,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
             index="1"
           >
             <div
-              aria-describedby="DndDescribedBy-14"
+              aria-describedby="DndDescribedBy-29"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -4684,7 +6160,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
             index="11"
           />
           <div
-            id="DndDescribedBy-14"
+            id="DndDescribedBy-29"
             style="display: none;"
           >
             
@@ -4696,7 +6172,7 @@ exports[`preferences - navigation to extension specific preferences > given in p
           <div
             aria-atomic="true"
             aria-live="assertive"
-            id="DndLiveRegion-14"
+            id="DndLiveRegion-29"
             role="status"
             style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
           />

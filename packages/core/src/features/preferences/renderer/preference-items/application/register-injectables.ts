@@ -12,6 +12,7 @@ import { registerInjectables as registerHotbarAutoHideInjectables } from "./hotb
 import { registerInjectables as registerMenuBarInjectables } from "./menu-bar/register-injectables";
 import { registerInjectables as registerSidebarMenuInjectables } from "./sidebar-menu/register-injectables";
 import { registerInjectables as registerStartUpInjectables } from "./start-up/register-injectables";
+import { registerInjectables as registerTabsInjectables } from "./tabs/register-injectables";
 import { registerInjectables as registerTimezoneInjectables } from "./timezone/register-injectables";
 
 import type { DiContainerForInjection } from "@ogre-tools/injectable";
@@ -44,6 +45,11 @@ export function registerInjectables(di: DiContainerForInjection): void {
   }
   try {
     registerStartUpInjectables(di);
+  } catch (e) {
+    /* Ignore duplicate registration */
+  }
+  try {
+    registerTabsInjectables(di);
   } catch (e) {
     /* Ignore duplicate registration */
   }

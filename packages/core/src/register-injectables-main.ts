@@ -45,6 +45,8 @@ import { registerInjectables as registerFeaturesFeaturesPreferencesChildFeatures
 import { registerInjectables as registerFeaturesFeaturesPreferencesCommonInjectables } from "./features/preferences/common/register-injectables";
 import { registerInjectables as registerFeaturesFeaturesSecretCertificatesMainInjectables } from "./features/secret-certificates/main/register-injectables";
 import { registerInjectables as registerFeaturesFeaturesShellSyncMainInjectables } from "./features/shell-sync/main/register-injectables";
+import { registerInjectables as registerFeaturesFeaturesTabsMainInjectables } from "./features/tabs/main/register-injectables";
+import { registerInjectables as registerFeaturesFeaturesTabsInjectables } from "./features/tabs/register-injectables";
 import { registerInjectables as registerFeaturesFeaturesTerminalShellLookupMainInjectables } from "./features/terminal-shell-lookup/main/register-injectables";
 import { registerInjectables as registerFeaturesFeaturesThemeFilesMainInjectables } from "./features/theme/files/main/register-injectables";
 import { registerInjectables as registerFeaturesFeaturesThemeSystemTypeMainInjectables } from "./features/theme/system-type/main/register-injectables";
@@ -100,6 +102,8 @@ export function registerInjectables(di: DiContainerForInjection): void {
   registerFeaturesFeaturesPreferencesCommonInjectables(di);
   registerFeaturesFeaturesSecretCertificatesMainInjectables(di);
   registerFeaturesFeaturesShellSyncMainInjectables(di);
+  registerFeaturesFeaturesTabsMainInjectables(di);
+  registerFeaturesFeaturesTabsInjectables(di);
   registerFeaturesFeaturesTerminalShellLookupMainInjectables(di);
   registerFeaturesFeaturesThemeFilesMainInjectables(di);
   registerFeaturesFeaturesThemeSystemTypeMainInjectables(di);

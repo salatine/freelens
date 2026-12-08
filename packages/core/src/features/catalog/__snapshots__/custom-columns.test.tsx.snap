@@ -72,6 +72,157 @@ exports[`custom category columns for catalog > renders 1`] = `
           />
         </div>
       </div>
+      <div
+        class="tabBar"
+        data-testid="app-tab-bar"
+      >
+        <div
+          aria-label="Open tabs"
+          class="tabList"
+          role="tablist"
+        >
+          <div
+            aria-describedby="DndDescribedBy-0"
+            aria-disabled="false"
+            aria-roledescription="sortable"
+            aria-selected="true"
+            class="tabItem active"
+            data-tab-active="true"
+            data-tab-ephemeral="true"
+            data-tab-pinned="false"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
+            role="tab"
+            style="transition: transform 0ms linear;"
+            tabindex="0"
+          >
+            <i
+              class="Icon tabIcon material focusable"
+              style="--size: 14px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="view_list"
+              >
+                view_list
+              </span>
+            </i>
+            <span
+              class="title ephemeral"
+            >
+              Catalog
+            </span>
+            <span
+              aria-label="Close Catalog"
+              class="closeButton"
+              data-testid="app-tab-close-some-irrelevant-random-id"
+              role="button"
+              tabindex="-1"
+            >
+              <i
+                class="Icon material focusable"
+                style="--size: 13px;"
+              >
+                <span
+                  class="icon"
+                  data-icon-name="close"
+                >
+                  close
+                </span>
+              </i>
+              <div>
+                Close (⌘W)
+              </div>
+            </span>
+          </div>
+          <div
+            id="DndDescribedBy-0"
+            style="display: none;"
+          >
+            
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+          </div>
+          <div
+            aria-atomic="true"
+            aria-live="assertive"
+            id="DndLiveRegion-0"
+            role="status"
+            style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+          />
+        </div>
+        <div
+          class="actions"
+        >
+          <button
+            aria-label="New Tab"
+            class="actionButton"
+            data-testid="tab-bar-new-tab"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="add"
+              >
+                add
+              </span>
+            </i>
+            <div>
+              New Tab (⌘T)
+            </div>
+          </button>
+          <button
+            aria-label="Toggle contextual tab filtering"
+            aria-pressed="false"
+            class="actionButton"
+            data-testid="tab-bar-contextual-filter"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 15px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="filter_list"
+              >
+                filter_list
+              </span>
+            </i>
+            <div>
+              Filter tabs by active context
+            </div>
+          </button>
+          <button
+            aria-label="All open tabs"
+            class="actionButton"
+            data-testid="tab-bar-all-tabs-menu"
+            id="app-tab-bar-all-tabs-trigger"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="expand_more"
+              >
+                expand_more
+              </span>
+            </i>
+            <div>
+              All open tabs
+            </div>
+          </button>
+        </div>
+      </div>
       <main>
         <div
           id="lens-views"
@@ -563,7 +714,7 @@ exports[`custom category columns for catalog > renders 1`] = `
             index="0"
           >
             <div
-              aria-describedby="DndDescribedBy-0"
+              aria-describedby="DndDescribedBy-1"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -588,7 +739,7 @@ exports[`custom category columns for catalog > renders 1`] = `
             index="1"
           >
             <div
-              aria-describedby="DndDescribedBy-0"
+              aria-describedby="DndDescribedBy-1"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -649,7 +800,7 @@ exports[`custom category columns for catalog > renders 1`] = `
             index="11"
           />
           <div
-            id="DndDescribedBy-0"
+            id="DndDescribedBy-1"
             style="display: none;"
           >
             
@@ -661,7 +812,7 @@ exports[`custom category columns for catalog > renders 1`] = `
           <div
             aria-atomic="true"
             aria-live="assertive"
-            id="DndLiveRegion-0"
+            id="DndLiveRegion-1"
             role="status"
             style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
           />
@@ -792,6 +943,157 @@ exports[`custom category columns for catalog > when category is added using defa
           <div
             class="separator"
           />
+        </div>
+      </div>
+      <div
+        class="tabBar"
+        data-testid="app-tab-bar"
+      >
+        <div
+          aria-label="Open tabs"
+          class="tabList"
+          role="tablist"
+        >
+          <div
+            aria-describedby="DndDescribedBy-12"
+            aria-disabled="false"
+            aria-roledescription="sortable"
+            aria-selected="true"
+            class="tabItem active"
+            data-tab-active="true"
+            data-tab-ephemeral="true"
+            data-tab-pinned="false"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
+            role="tab"
+            style="transition: transform 0ms linear;"
+            tabindex="0"
+          >
+            <i
+              class="Icon tabIcon material focusable"
+              style="--size: 14px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="view_list"
+              >
+                view_list
+              </span>
+            </i>
+            <span
+              class="title ephemeral"
+            >
+              Catalog
+            </span>
+            <span
+              aria-label="Close Catalog"
+              class="closeButton"
+              data-testid="app-tab-close-some-irrelevant-random-id"
+              role="button"
+              tabindex="-1"
+            >
+              <i
+                class="Icon material focusable"
+                style="--size: 13px;"
+              >
+                <span
+                  class="icon"
+                  data-icon-name="close"
+                >
+                  close
+                </span>
+              </i>
+              <div>
+                Close (⌘W)
+              </div>
+            </span>
+          </div>
+          <div
+            id="DndDescribedBy-12"
+            style="display: none;"
+          >
+            
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+          </div>
+          <div
+            aria-atomic="true"
+            aria-live="assertive"
+            id="DndLiveRegion-12"
+            role="status"
+            style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+          />
+        </div>
+        <div
+          class="actions"
+        >
+          <button
+            aria-label="New Tab"
+            class="actionButton"
+            data-testid="tab-bar-new-tab"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="add"
+              >
+                add
+              </span>
+            </i>
+            <div>
+              New Tab (⌘T)
+            </div>
+          </button>
+          <button
+            aria-label="Toggle contextual tab filtering"
+            aria-pressed="false"
+            class="actionButton"
+            data-testid="tab-bar-contextual-filter"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 15px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="filter_list"
+              >
+                filter_list
+              </span>
+            </i>
+            <div>
+              Filter tabs by active context
+            </div>
+          </button>
+          <button
+            aria-label="All open tabs"
+            class="actionButton"
+            data-testid="tab-bar-all-tabs-menu"
+            id="app-tab-bar-all-tabs-trigger"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="expand_more"
+              >
+                expand_more
+              </span>
+            </i>
+            <div>
+              All open tabs
+            </div>
+          </button>
         </div>
       </div>
       <main>
@@ -1316,7 +1618,7 @@ exports[`custom category columns for catalog > when category is added using defa
             index="0"
           >
             <div
-              aria-describedby="DndDescribedBy-6"
+              aria-describedby="DndDescribedBy-13"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -1341,7 +1643,7 @@ exports[`custom category columns for catalog > when category is added using defa
             index="1"
           >
             <div
-              aria-describedby="DndDescribedBy-6"
+              aria-describedby="DndDescribedBy-13"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -1402,7 +1704,7 @@ exports[`custom category columns for catalog > when category is added using defa
             index="11"
           />
           <div
-            id="DndDescribedBy-6"
+            id="DndDescribedBy-13"
             style="display: none;"
           >
             
@@ -1414,7 +1716,7 @@ exports[`custom category columns for catalog > when category is added using defa
           <div
             aria-atomic="true"
             aria-live="assertive"
-            id="DndLiveRegion-6"
+            id="DndLiveRegion-13"
             role="status"
             style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
           />
@@ -1545,6 +1847,157 @@ exports[`custom category columns for catalog > when category is added using defa
           <div
             class="separator"
           />
+        </div>
+      </div>
+      <div
+        class="tabBar"
+        data-testid="app-tab-bar"
+      >
+        <div
+          aria-label="Open tabs"
+          class="tabList"
+          role="tablist"
+        >
+          <div
+            aria-describedby="DndDescribedBy-30"
+            aria-disabled="false"
+            aria-roledescription="sortable"
+            aria-selected="true"
+            class="tabItem active"
+            data-tab-active="true"
+            data-tab-ephemeral="true"
+            data-tab-pinned="false"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
+            role="tab"
+            style="transition: transform 0ms linear;"
+            tabindex="0"
+          >
+            <i
+              class="Icon tabIcon material focusable"
+              style="--size: 14px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="view_list"
+              >
+                view_list
+              </span>
+            </i>
+            <span
+              class="title ephemeral"
+            >
+              Catalog
+            </span>
+            <span
+              aria-label="Close Catalog"
+              class="closeButton"
+              data-testid="app-tab-close-some-irrelevant-random-id"
+              role="button"
+              tabindex="-1"
+            >
+              <i
+                class="Icon material focusable"
+                style="--size: 13px;"
+              >
+                <span
+                  class="icon"
+                  data-icon-name="close"
+                >
+                  close
+                </span>
+              </i>
+              <div>
+                Close (⌘W)
+              </div>
+            </span>
+          </div>
+          <div
+            id="DndDescribedBy-30"
+            style="display: none;"
+          >
+            
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+          </div>
+          <div
+            aria-atomic="true"
+            aria-live="assertive"
+            id="DndLiveRegion-30"
+            role="status"
+            style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+          />
+        </div>
+        <div
+          class="actions"
+        >
+          <button
+            aria-label="New Tab"
+            class="actionButton"
+            data-testid="tab-bar-new-tab"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="add"
+              >
+                add
+              </span>
+            </i>
+            <div>
+              New Tab (⌘T)
+            </div>
+          </button>
+          <button
+            aria-label="Toggle contextual tab filtering"
+            aria-pressed="false"
+            class="actionButton"
+            data-testid="tab-bar-contextual-filter"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 15px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="filter_list"
+              >
+                filter_list
+              </span>
+            </i>
+            <div>
+              Filter tabs by active context
+            </div>
+          </button>
+          <button
+            aria-label="All open tabs"
+            class="actionButton"
+            data-testid="tab-bar-all-tabs-menu"
+            id="app-tab-bar-all-tabs-trigger"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="expand_more"
+              >
+                expand_more
+              </span>
+            </i>
+            <div>
+              All open tabs
+            </div>
+          </button>
         </div>
       </div>
       <main>
@@ -2059,7 +2512,7 @@ exports[`custom category columns for catalog > when category is added using defa
             index="0"
           >
             <div
-              aria-describedby="DndDescribedBy-15"
+              aria-describedby="DndDescribedBy-31"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -2084,7 +2537,7 @@ exports[`custom category columns for catalog > when category is added using defa
             index="1"
           >
             <div
-              aria-describedby="DndDescribedBy-15"
+              aria-describedby="DndDescribedBy-31"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -2145,7 +2598,7 @@ exports[`custom category columns for catalog > when category is added using defa
             index="11"
           />
           <div
-            id="DndDescribedBy-15"
+            id="DndDescribedBy-31"
             style="display: none;"
           >
             
@@ -2157,7 +2610,7 @@ exports[`custom category columns for catalog > when category is added using defa
           <div
             aria-atomic="true"
             aria-live="assertive"
-            id="DndLiveRegion-15"
+            id="DndLiveRegion-31"
             role="status"
             style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
           />
@@ -2288,6 +2741,157 @@ exports[`custom category columns for catalog > when category is added using defa
           <div
             class="separator"
           />
+        </div>
+      </div>
+      <div
+        class="tabBar"
+        data-testid="app-tab-bar"
+      >
+        <div
+          aria-label="Open tabs"
+          class="tabList"
+          role="tablist"
+        >
+          <div
+            aria-describedby="DndDescribedBy-18"
+            aria-disabled="false"
+            aria-roledescription="sortable"
+            aria-selected="true"
+            class="tabItem active"
+            data-tab-active="true"
+            data-tab-ephemeral="true"
+            data-tab-pinned="false"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
+            role="tab"
+            style="transition: transform 0ms linear;"
+            tabindex="0"
+          >
+            <i
+              class="Icon tabIcon material focusable"
+              style="--size: 14px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="view_list"
+              >
+                view_list
+              </span>
+            </i>
+            <span
+              class="title ephemeral"
+            >
+              Catalog
+            </span>
+            <span
+              aria-label="Close Catalog"
+              class="closeButton"
+              data-testid="app-tab-close-some-irrelevant-random-id"
+              role="button"
+              tabindex="-1"
+            >
+              <i
+                class="Icon material focusable"
+                style="--size: 13px;"
+              >
+                <span
+                  class="icon"
+                  data-icon-name="close"
+                >
+                  close
+                </span>
+              </i>
+              <div>
+                Close (⌘W)
+              </div>
+            </span>
+          </div>
+          <div
+            id="DndDescribedBy-18"
+            style="display: none;"
+          >
+            
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+          </div>
+          <div
+            aria-atomic="true"
+            aria-live="assertive"
+            id="DndLiveRegion-18"
+            role="status"
+            style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+          />
+        </div>
+        <div
+          class="actions"
+        >
+          <button
+            aria-label="New Tab"
+            class="actionButton"
+            data-testid="tab-bar-new-tab"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="add"
+              >
+                add
+              </span>
+            </i>
+            <div>
+              New Tab (⌘T)
+            </div>
+          </button>
+          <button
+            aria-label="Toggle contextual tab filtering"
+            aria-pressed="false"
+            class="actionButton"
+            data-testid="tab-bar-contextual-filter"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 15px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="filter_list"
+              >
+                filter_list
+              </span>
+            </i>
+            <div>
+              Filter tabs by active context
+            </div>
+          </button>
+          <button
+            aria-label="All open tabs"
+            class="actionButton"
+            data-testid="tab-bar-all-tabs-menu"
+            id="app-tab-bar-all-tabs-trigger"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="expand_more"
+              >
+                expand_more
+              </span>
+            </i>
+            <div>
+              All open tabs
+            </div>
+          </button>
         </div>
       </div>
       <main>
@@ -2788,7 +3392,7 @@ exports[`custom category columns for catalog > when category is added using defa
             index="0"
           >
             <div
-              aria-describedby="DndDescribedBy-9"
+              aria-describedby="DndDescribedBy-19"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -2813,7 +3417,7 @@ exports[`custom category columns for catalog > when category is added using defa
             index="1"
           >
             <div
-              aria-describedby="DndDescribedBy-9"
+              aria-describedby="DndDescribedBy-19"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -2874,7 +3478,7 @@ exports[`custom category columns for catalog > when category is added using defa
             index="11"
           />
           <div
-            id="DndDescribedBy-9"
+            id="DndDescribedBy-19"
             style="display: none;"
           >
             
@@ -2886,7 +3490,7 @@ exports[`custom category columns for catalog > when category is added using defa
           <div
             aria-atomic="true"
             aria-live="assertive"
-            id="DndLiveRegion-9"
+            id="DndLiveRegion-19"
             role="status"
             style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
           />
@@ -3017,6 +3621,157 @@ exports[`custom category columns for catalog > when category is added with custo
           <div
             class="separator"
           />
+        </div>
+      </div>
+      <div
+        class="tabBar"
+        data-testid="app-tab-bar"
+      >
+        <div
+          aria-label="Open tabs"
+          class="tabList"
+          role="tablist"
+        >
+          <div
+            aria-describedby="DndDescribedBy-46"
+            aria-disabled="false"
+            aria-roledescription="sortable"
+            aria-selected="true"
+            class="tabItem active"
+            data-tab-active="true"
+            data-tab-ephemeral="true"
+            data-tab-pinned="false"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
+            role="tab"
+            style="transition: transform 0ms linear;"
+            tabindex="0"
+          >
+            <i
+              class="Icon tabIcon material focusable"
+              style="--size: 14px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="view_list"
+              >
+                view_list
+              </span>
+            </i>
+            <span
+              class="title ephemeral"
+            >
+              Catalog
+            </span>
+            <span
+              aria-label="Close Catalog"
+              class="closeButton"
+              data-testid="app-tab-close-some-irrelevant-random-id"
+              role="button"
+              tabindex="-1"
+            >
+              <i
+                class="Icon material focusable"
+                style="--size: 13px;"
+              >
+                <span
+                  class="icon"
+                  data-icon-name="close"
+                >
+                  close
+                </span>
+              </i>
+              <div>
+                Close (⌘W)
+              </div>
+            </span>
+          </div>
+          <div
+            id="DndDescribedBy-46"
+            style="display: none;"
+          >
+            
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+          </div>
+          <div
+            aria-atomic="true"
+            aria-live="assertive"
+            id="DndLiveRegion-46"
+            role="status"
+            style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+          />
+        </div>
+        <div
+          class="actions"
+        >
+          <button
+            aria-label="New Tab"
+            class="actionButton"
+            data-testid="tab-bar-new-tab"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="add"
+              >
+                add
+              </span>
+            </i>
+            <div>
+              New Tab (⌘T)
+            </div>
+          </button>
+          <button
+            aria-label="Toggle contextual tab filtering"
+            aria-pressed="false"
+            class="actionButton"
+            data-testid="tab-bar-contextual-filter"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 15px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="filter_list"
+              >
+                filter_list
+              </span>
+            </i>
+            <div>
+              Filter tabs by active context
+            </div>
+          </button>
+          <button
+            aria-label="All open tabs"
+            class="actionButton"
+            data-testid="tab-bar-all-tabs-menu"
+            id="app-tab-bar-all-tabs-trigger"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="expand_more"
+              >
+                expand_more
+              </span>
+            </i>
+            <div>
+              All open tabs
+            </div>
+          </button>
         </div>
       </div>
       <main>
@@ -3541,7 +4296,7 @@ exports[`custom category columns for catalog > when category is added with custo
             index="0"
           >
             <div
-              aria-describedby="DndDescribedBy-23"
+              aria-describedby="DndDescribedBy-47"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -3566,7 +4321,7 @@ exports[`custom category columns for catalog > when category is added with custo
             index="1"
           >
             <div
-              aria-describedby="DndDescribedBy-23"
+              aria-describedby="DndDescribedBy-47"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -3627,7 +4382,7 @@ exports[`custom category columns for catalog > when category is added with custo
             index="11"
           />
           <div
-            id="DndDescribedBy-23"
+            id="DndDescribedBy-47"
             style="display: none;"
           >
             
@@ -3639,7 +4394,7 @@ exports[`custom category columns for catalog > when category is added with custo
           <div
             aria-atomic="true"
             aria-live="assertive"
-            id="DndLiveRegion-23"
+            id="DndLiveRegion-47"
             role="status"
             style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
           />
@@ -3770,6 +4525,157 @@ exports[`custom category columns for catalog > when category is added with custo
           <div
             class="separator"
           />
+        </div>
+      </div>
+      <div
+        class="tabBar"
+        data-testid="app-tab-bar"
+      >
+        <div
+          aria-label="Open tabs"
+          class="tabList"
+          role="tablist"
+        >
+          <div
+            aria-describedby="DndDescribedBy-52"
+            aria-disabled="false"
+            aria-roledescription="sortable"
+            aria-selected="true"
+            class="tabItem active"
+            data-tab-active="true"
+            data-tab-ephemeral="true"
+            data-tab-pinned="false"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
+            role="tab"
+            style="transition: transform 0ms linear;"
+            tabindex="0"
+          >
+            <i
+              class="Icon tabIcon material focusable"
+              style="--size: 14px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="view_list"
+              >
+                view_list
+              </span>
+            </i>
+            <span
+              class="title ephemeral"
+            >
+              Catalog
+            </span>
+            <span
+              aria-label="Close Catalog"
+              class="closeButton"
+              data-testid="app-tab-close-some-irrelevant-random-id"
+              role="button"
+              tabindex="-1"
+            >
+              <i
+                class="Icon material focusable"
+                style="--size: 13px;"
+              >
+                <span
+                  class="icon"
+                  data-icon-name="close"
+                >
+                  close
+                </span>
+              </i>
+              <div>
+                Close (⌘W)
+              </div>
+            </span>
+          </div>
+          <div
+            id="DndDescribedBy-52"
+            style="display: none;"
+          >
+            
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+          </div>
+          <div
+            aria-atomic="true"
+            aria-live="assertive"
+            id="DndLiveRegion-52"
+            role="status"
+            style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+          />
+        </div>
+        <div
+          class="actions"
+        >
+          <button
+            aria-label="New Tab"
+            class="actionButton"
+            data-testid="tab-bar-new-tab"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="add"
+              >
+                add
+              </span>
+            </i>
+            <div>
+              New Tab (⌘T)
+            </div>
+          </button>
+          <button
+            aria-label="Toggle contextual tab filtering"
+            aria-pressed="false"
+            class="actionButton"
+            data-testid="tab-bar-contextual-filter"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 15px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="filter_list"
+              >
+                filter_list
+              </span>
+            </i>
+            <div>
+              Filter tabs by active context
+            </div>
+          </button>
+          <button
+            aria-label="All open tabs"
+            class="actionButton"
+            data-testid="tab-bar-all-tabs-menu"
+            id="app-tab-bar-all-tabs-trigger"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="expand_more"
+              >
+                expand_more
+              </span>
+            </i>
+            <div>
+              All open tabs
+            </div>
+          </button>
         </div>
       </div>
       <main>
@@ -4222,7 +5128,7 @@ exports[`custom category columns for catalog > when category is added with custo
             index="0"
           >
             <div
-              aria-describedby="DndDescribedBy-26"
+              aria-describedby="DndDescribedBy-53"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -4247,7 +5153,7 @@ exports[`custom category columns for catalog > when category is added with custo
             index="1"
           >
             <div
-              aria-describedby="DndDescribedBy-26"
+              aria-describedby="DndDescribedBy-53"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -4308,7 +5214,7 @@ exports[`custom category columns for catalog > when category is added with custo
             index="11"
           />
           <div
-            id="DndDescribedBy-26"
+            id="DndDescribedBy-53"
             style="display: none;"
           >
             
@@ -4320,7 +5226,7 @@ exports[`custom category columns for catalog > when category is added with custo
           <div
             aria-atomic="true"
             aria-live="assertive"
-            id="DndLiveRegion-26"
+            id="DndLiveRegion-53"
             role="status"
             style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
           />
@@ -4451,6 +5357,157 @@ exports[`custom category columns for catalog > when category is added without de
           <div
             class="separator"
           />
+        </div>
+      </div>
+      <div
+        class="tabBar"
+        data-testid="app-tab-bar"
+      >
+        <div
+          aria-label="Open tabs"
+          class="tabList"
+          role="tablist"
+        >
+          <div
+            aria-describedby="DndDescribedBy-66"
+            aria-disabled="false"
+            aria-roledescription="sortable"
+            aria-selected="true"
+            class="tabItem active"
+            data-tab-active="true"
+            data-tab-ephemeral="true"
+            data-tab-pinned="false"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
+            role="tab"
+            style="transition: transform 0ms linear;"
+            tabindex="0"
+          >
+            <i
+              class="Icon tabIcon material focusable"
+              style="--size: 14px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="view_list"
+              >
+                view_list
+              </span>
+            </i>
+            <span
+              class="title ephemeral"
+            >
+              Catalog
+            </span>
+            <span
+              aria-label="Close Catalog"
+              class="closeButton"
+              data-testid="app-tab-close-some-irrelevant-random-id"
+              role="button"
+              tabindex="-1"
+            >
+              <i
+                class="Icon material focusable"
+                style="--size: 13px;"
+              >
+                <span
+                  class="icon"
+                  data-icon-name="close"
+                >
+                  close
+                </span>
+              </i>
+              <div>
+                Close (⌘W)
+              </div>
+            </span>
+          </div>
+          <div
+            id="DndDescribedBy-66"
+            style="display: none;"
+          >
+            
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+          </div>
+          <div
+            aria-atomic="true"
+            aria-live="assertive"
+            id="DndLiveRegion-66"
+            role="status"
+            style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+          />
+        </div>
+        <div
+          class="actions"
+        >
+          <button
+            aria-label="New Tab"
+            class="actionButton"
+            data-testid="tab-bar-new-tab"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="add"
+              >
+                add
+              </span>
+            </i>
+            <div>
+              New Tab (⌘T)
+            </div>
+          </button>
+          <button
+            aria-label="Toggle contextual tab filtering"
+            aria-pressed="false"
+            class="actionButton"
+            data-testid="tab-bar-contextual-filter"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 15px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="filter_list"
+              >
+                filter_list
+              </span>
+            </i>
+            <div>
+              Filter tabs by active context
+            </div>
+          </button>
+          <button
+            aria-label="All open tabs"
+            class="actionButton"
+            data-testid="tab-bar-all-tabs-menu"
+            id="app-tab-bar-all-tabs-trigger"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="expand_more"
+              >
+                expand_more
+              </span>
+            </i>
+            <div>
+              All open tabs
+            </div>
+          </button>
         </div>
       </div>
       <main>
@@ -4975,7 +6032,7 @@ exports[`custom category columns for catalog > when category is added without de
             index="0"
           >
             <div
-              aria-describedby="DndDescribedBy-33"
+              aria-describedby="DndDescribedBy-67"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -5000,7 +6057,7 @@ exports[`custom category columns for catalog > when category is added without de
             index="1"
           >
             <div
-              aria-describedby="DndDescribedBy-33"
+              aria-describedby="DndDescribedBy-67"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -5061,7 +6118,7 @@ exports[`custom category columns for catalog > when category is added without de
             index="11"
           />
           <div
-            id="DndDescribedBy-33"
+            id="DndDescribedBy-67"
             style="display: none;"
           >
             
@@ -5073,7 +6130,7 @@ exports[`custom category columns for catalog > when category is added without de
           <div
             aria-atomic="true"
             aria-live="assertive"
-            id="DndLiveRegion-33"
+            id="DndLiveRegion-67"
             role="status"
             style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
           />
@@ -5204,6 +6261,157 @@ exports[`custom category columns for catalog > when category is added without de
           <div
             class="separator"
           />
+        </div>
+      </div>
+      <div
+        class="tabBar"
+        data-testid="app-tab-bar"
+      >
+        <div
+          aria-label="Open tabs"
+          class="tabList"
+          role="tablist"
+        >
+          <div
+            aria-describedby="DndDescribedBy-72"
+            aria-disabled="false"
+            aria-roledescription="sortable"
+            aria-selected="true"
+            class="tabItem active"
+            data-tab-active="true"
+            data-tab-ephemeral="true"
+            data-tab-pinned="false"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
+            role="tab"
+            style="transition: transform 0ms linear;"
+            tabindex="0"
+          >
+            <i
+              class="Icon tabIcon material focusable"
+              style="--size: 14px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="view_list"
+              >
+                view_list
+              </span>
+            </i>
+            <span
+              class="title ephemeral"
+            >
+              Catalog
+            </span>
+            <span
+              aria-label="Close Catalog"
+              class="closeButton"
+              data-testid="app-tab-close-some-irrelevant-random-id"
+              role="button"
+              tabindex="-1"
+            >
+              <i
+                class="Icon material focusable"
+                style="--size: 13px;"
+              >
+                <span
+                  class="icon"
+                  data-icon-name="close"
+                >
+                  close
+                </span>
+              </i>
+              <div>
+                Close (⌘W)
+              </div>
+            </span>
+          </div>
+          <div
+            id="DndDescribedBy-72"
+            style="display: none;"
+          >
+            
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+          </div>
+          <div
+            aria-atomic="true"
+            aria-live="assertive"
+            id="DndLiveRegion-72"
+            role="status"
+            style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+          />
+        </div>
+        <div
+          class="actions"
+        >
+          <button
+            aria-label="New Tab"
+            class="actionButton"
+            data-testid="tab-bar-new-tab"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="add"
+              >
+                add
+              </span>
+            </i>
+            <div>
+              New Tab (⌘T)
+            </div>
+          </button>
+          <button
+            aria-label="Toggle contextual tab filtering"
+            aria-pressed="false"
+            class="actionButton"
+            data-testid="tab-bar-contextual-filter"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 15px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="filter_list"
+              >
+                filter_list
+              </span>
+            </i>
+            <div>
+              Filter tabs by active context
+            </div>
+          </button>
+          <button
+            aria-label="All open tabs"
+            class="actionButton"
+            data-testid="tab-bar-all-tabs-menu"
+            id="app-tab-bar-all-tabs-trigger"
+            type="button"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 16px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="expand_more"
+              >
+                expand_more
+              </span>
+            </i>
+            <div>
+              All open tabs
+            </div>
+          </button>
         </div>
       </div>
       <main>
@@ -5642,7 +6850,7 @@ exports[`custom category columns for catalog > when category is added without de
             index="0"
           >
             <div
-              aria-describedby="DndDescribedBy-36"
+              aria-describedby="DndDescribedBy-73"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -5667,7 +6875,7 @@ exports[`custom category columns for catalog > when category is added without de
             index="1"
           >
             <div
-              aria-describedby="DndDescribedBy-36"
+              aria-describedby="DndDescribedBy-73"
               aria-disabled="false"
               aria-roledescription="draggable"
               role="button"
@@ -5728,7 +6936,7 @@ exports[`custom category columns for catalog > when category is added without de
             index="11"
           />
           <div
-            id="DndDescribedBy-36"
+            id="DndDescribedBy-73"
             style="display: none;"
           >
             
@@ -5740,7 +6948,7 @@ exports[`custom category columns for catalog > when category is added without de
           <div
             aria-atomic="true"
             aria-live="assertive"
-            id="DndLiveRegion-36"
+            id="DndLiveRegion-73"
             role="status"
             style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
           />

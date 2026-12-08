@@ -44,6 +44,8 @@ import { registerInjectables as registerFeaturesFeaturesPreferencesRendererInjec
 import { registerInjectables as registerFeaturesFeaturesSecretCertificatesRendererInjectables } from "./features/secret-certificates/renderer/register-injectables";
 import { registerInjectables as registerFeaturesFeaturesShellSyncRendererInjectables } from "./features/shell-sync/renderer/register-injectables";
 import { registerInjectables as registerFeaturesFeaturesStandaloneTerminalRendererInjectables } from "./features/standalone-terminal/renderer/register-injectables";
+import { registerInjectables as registerFeaturesFeaturesTabsInjectables } from "./features/tabs/register-injectables";
+import { registerInjectables as registerFeaturesFeaturesTabsRendererInjectables } from "./features/tabs/renderer/register-injectables";
 import { registerInjectables as registerFeaturesFeaturesTerminalRendererInjectables } from "./features/terminal/renderer/register-injectables";
 import { registerInjectables as registerFeaturesFeaturesTerminalShellLookupRendererInjectables } from "./features/terminal-shell-lookup/renderer/register-injectables";
 import { registerInjectables as registerFeaturesFeaturesThemeFilesRendererInjectables } from "./features/theme/files/renderer/register-injectables";
@@ -99,6 +101,8 @@ export function registerInjectables(di: DiContainerForInjection): void {
   registerFeaturesFeaturesSecretCertificatesRendererInjectables(di);
   registerFeaturesFeaturesShellSyncRendererInjectables(di);
   registerFeaturesFeaturesStandaloneTerminalRendererInjectables(di);
+  registerFeaturesFeaturesTabsRendererInjectables(di);
+  registerFeaturesFeaturesTabsInjectables(di);
   registerFeaturesFeaturesTerminalRendererInjectables(di);
   registerFeaturesFeaturesTerminalShellLookupRendererInjectables(di);
   registerFeaturesFeaturesThemeFilesRendererInjectables(di);

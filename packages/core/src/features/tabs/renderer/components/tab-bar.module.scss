@@ -1,0 +1,105 @@
+/**
+ * Copyright (c) Freelens Authors. All rights reserved.
+ * Licensed under MIT License. See LICENSE in root directory for more information.
+ */
+
+.tabBar {
+  --app-tab-bar-height: 34px;
+
+  grid-area: tabbar;
+  display: flex;
+  align-items: center;
+  height: var(--app-tab-bar-height);
+  min-width: 0;
+  background-color: var(--layoutTabsBackground);
+  border-bottom: 1px solid var(--borderFaintColor);
+  user-select: none;
+  z-index: 2;
+}
+
+.tabList {
+  display: flex;
+  align-items: stretch;
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+  height: 100%;
+  padding: 0 6px;
+  border-left: 1px solid var(--borderFaintColor);
+}
+
+.actionButton {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: 24px;
+  min-width: 24px;
+  padding: 0 4px;
+  border-radius: 4px;
+  color: var(--textColorSecondary);
+  cursor: pointer;
+  transition:
+    background-color 120ms ease,
+    color 120ms ease;
+
+  &:hover {
+    background-color: var(--sidebarItemHoverBackground);
+    color: var(--textColorPrimary);
+  }
+
+  &.activeFilter {
+    background-color: color-mix(in srgb, var(--primary) 18%, transparent);
+    color: var(--primary);
+  }
+}
+
+.hiddenCountBadge {
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.allTabsMenuItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+}
+
+.allTabsMenuCluster {
+  font-size: 11px;
+  color: var(--textColorSecondary);
+}
+
+.allTabsMenuTitle {
+  flex: 1 1 auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  &.ephemeral {
+    font-style: italic;
+  }
+}
+
+.menuDivider {
+  height: 1px;
+  margin: 4px 0;
+  background-color: var(--borderFaintColor);
+}

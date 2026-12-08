@@ -70,6 +70,156 @@ exports[`navigate to extension page > renders 1`] = `
         />
       </div>
     </div>
+    <div
+      class="tabBar"
+      data-testid="app-tab-bar"
+    >
+      <div
+        aria-label="Open tabs"
+        class="tabList"
+        role="tablist"
+      >
+        <div
+          aria-describedby="DndDescribedBy-0"
+          aria-disabled="false"
+          aria-roledescription="sortable"
+          aria-selected="true"
+          class="tabItem active"
+          data-tab-active="true"
+          data-tab-ephemeral="true"
+          data-tab-pinned="false"
+          data-testid="app-tab-some-irrelevant-random-id"
+          id="app-tab-some-irrelevant-random-id"
+          role="tab"
+          tabindex="0"
+        >
+          <i
+            class="Icon tabIcon material focusable"
+            style="--size: 14px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="home"
+            >
+              home
+            </span>
+          </i>
+          <span
+            class="title ephemeral"
+          >
+            Welcome
+          </span>
+          <span
+            aria-label="Close Welcome"
+            class="closeButton"
+            data-testid="app-tab-close-some-irrelevant-random-id"
+            role="button"
+            tabindex="-1"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 13px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="close"
+              >
+                close
+              </span>
+            </i>
+            <div>
+              Close (⌘W)
+            </div>
+          </span>
+        </div>
+        <div
+          id="DndDescribedBy-0"
+          style="display: none;"
+        >
+          
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+        </div>
+        <div
+          aria-atomic="true"
+          aria-live="assertive"
+          id="DndLiveRegion-0"
+          role="status"
+          style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+        />
+      </div>
+      <div
+        class="actions"
+      >
+        <button
+          aria-label="New Tab"
+          class="actionButton"
+          data-testid="tab-bar-new-tab"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="add"
+            >
+              add
+            </span>
+          </i>
+          <div>
+            New Tab (⌘T)
+          </div>
+        </button>
+        <button
+          aria-label="Toggle contextual tab filtering"
+          aria-pressed="false"
+          class="actionButton"
+          data-testid="tab-bar-contextual-filter"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 15px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="filter_list"
+            >
+              filter_list
+            </span>
+          </i>
+          <div>
+            Filter tabs by active context
+          </div>
+        </button>
+        <button
+          aria-label="All open tabs"
+          class="actionButton"
+          data-testid="tab-bar-all-tabs-menu"
+          id="app-tab-bar-all-tabs-trigger"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="expand_more"
+            >
+              expand_more
+            </span>
+          </i>
+          <div>
+            All open tabs
+          </div>
+        </button>
+      </div>
+    </div>
     <main>
       <div
         id="lens-views"
@@ -303,782 +453,6 @@ exports[`navigate to extension page > renders 1`] = `
           index="0"
         >
           <div
-            aria-describedby="DndDescribedBy-0"
-            aria-disabled="false"
-            aria-roledescription="draggable"
-            role="button"
-            style="z-index: 12; position: absolute; opacity: 1; pointer-events: auto;"
-            tabindex="0"
-          >
-            <div
-              class="HotbarIcon contextMenuAvailable"
-            >
-              <div
-                class="Avatar rounded disabled avatar"
-                id="hotbarIcon-hotbar-icon-welcome-page-entity"
-                style="width: 40px; height: 40px; background: rgb(110, 77, 28);"
-              >
-                WP
-              </div>
-            </div>
-          </div>
-        </div>
-        <div
-          class="HotbarCell animateDown"
-          index="1"
-        >
-          <div
-            aria-describedby="DndDescribedBy-0"
-            aria-disabled="false"
-            aria-roledescription="draggable"
-            role="button"
-            style="z-index: 11; position: absolute; opacity: 1; pointer-events: auto;"
-            tabindex="0"
-          >
-            <div
-              class="HotbarIcon contextMenuAvailable"
-            >
-              <div
-                class="Avatar rounded disabled avatar"
-                id="hotbarIcon-hotbar-icon-catalog-entity"
-                style="width: 40px; height: 40px; background: rgb(36, 110, 28);"
-              >
-                Ca
-              </div>
-            </div>
-          </div>
-        </div>
-        <div
-          class="HotbarCell animateDown"
-          index="2"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="3"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="4"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="5"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="6"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="7"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="8"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="9"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="10"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="11"
-        />
-        <div
-          id="DndDescribedBy-0"
-          style="display: none;"
-        >
-          
-    To pick up a draggable item, press the space bar.
-    While dragging, use the arrow keys to move the item.
-    Press space again to drop the item in its new position, or press escape to cancel.
-  
-        </div>
-        <div
-          aria-atomic="true"
-          aria-live="assertive"
-          id="DndLiveRegion-0"
-          role="status"
-          style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
-        />
-      </div>
-      <div
-        class="HotbarSelector"
-      >
-        <i
-          class="Icon material interactive focusable"
-          tabindex="0"
-        >
-          <span
-            class="icon"
-            data-icon-name="arrow_left"
-          >
-            arrow_left
-          </span>
-        </i>
-        <div
-          class="HotbarIndex"
-        >
-          <div
-            class="badge Badge small clickable"
-            data-testid="hotbar-menu-badge-for-Default"
-            id="hotbarIndex"
-          >
-            1
-          </div>
-        </div>
-        <i
-          class="Icon material interactive focusable"
-          tabindex="0"
-        >
-          <span
-            class="icon"
-            data-icon-name="arrow_right"
-          >
-            arrow_right
-          </span>
-        </i>
-      </div>
-    </div>
-    <div
-      class="StatusBar"
-      data-testid="status-bar"
-    >
-      <div
-        class="leftSide"
-        data-testid="status-bar-left"
-      />
-      <div
-        class="rightSide"
-        data-testid="status-bar-right"
-      />
-    </div>
-  </div>
-</div>
-`;
-
-exports[`navigate to extension page > when extension navigates to child route > renders 1`] = `
-<div>
-  <div
-    class="Notifications"
-  />
-  <div
-    class="ClusterManager"
-  >
-    <div
-      class="topBar"
-    >
-      <div
-        class="items"
-      >
-        <div
-          class="preventedDragging"
-        >
-          <i
-            class="Icon material interactive focusable"
-            data-testid="home-button"
-            tabindex="0"
-          >
-            <span
-              class="icon"
-              data-icon-name="home"
-            >
-              home
-            </span>
-          </i>
-        </div>
-        <div
-          class="size-sm"
-        />
-        <div
-          class="preventedDragging"
-        >
-          <i
-            class="Icon material interactive disabled focusable"
-            data-testid="history-back"
-          >
-            <span
-              class="icon"
-              data-icon-name="arrow_back"
-            >
-              arrow_back
-            </span>
-          </i>
-        </div>
-        <div
-          class="size-sm"
-        />
-        <div
-          class="preventedDragging"
-        >
-          <i
-            class="Icon material interactive disabled focusable"
-            data-testid="history-forward"
-          >
-            <span
-              class="icon"
-              data-icon-name="arrow_forward"
-            >
-              arrow_forward
-            </span>
-          </i>
-        </div>
-        <div
-          class="separator"
-        />
-      </div>
-    </div>
-    <main>
-      <div
-        id="lens-views"
-      />
-      <div>
-        Child page
-      </div>
-    </main>
-    <div
-      class="HotbarMenu flex flex-col"
-    >
-      <div
-        class="HotbarItems flex flex-col"
-      >
-        <div
-          class="HotbarCell animateDown"
-          index="0"
-        >
-          <div
-            aria-describedby="DndDescribedBy-10"
-            aria-disabled="false"
-            aria-roledescription="draggable"
-            role="button"
-            style="z-index: 12; position: absolute; opacity: 1; pointer-events: auto;"
-            tabindex="0"
-          >
-            <div
-              class="HotbarIcon contextMenuAvailable"
-            >
-              <div
-                class="Avatar rounded disabled avatar"
-                id="hotbarIcon-hotbar-icon-welcome-page-entity"
-                style="width: 40px; height: 40px; background: rgb(110, 77, 28);"
-              >
-                WP
-              </div>
-            </div>
-          </div>
-        </div>
-        <div
-          class="HotbarCell animateDown"
-          index="1"
-        >
-          <div
-            aria-describedby="DndDescribedBy-10"
-            aria-disabled="false"
-            aria-roledescription="draggable"
-            role="button"
-            style="z-index: 11; position: absolute; opacity: 1; pointer-events: auto;"
-            tabindex="0"
-          >
-            <div
-              class="HotbarIcon contextMenuAvailable"
-            >
-              <div
-                class="Avatar rounded disabled avatar"
-                id="hotbarIcon-hotbar-icon-catalog-entity"
-                style="width: 40px; height: 40px; background: rgb(36, 110, 28);"
-              >
-                Ca
-              </div>
-            </div>
-          </div>
-        </div>
-        <div
-          class="HotbarCell animateDown"
-          index="2"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="3"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="4"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="5"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="6"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="7"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="8"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="9"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="10"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="11"
-        />
-        <div
-          id="DndDescribedBy-10"
-          style="display: none;"
-        >
-          
-    To pick up a draggable item, press the space bar.
-    While dragging, use the arrow keys to move the item.
-    Press space again to drop the item in its new position, or press escape to cancel.
-  
-        </div>
-        <div
-          aria-atomic="true"
-          aria-live="assertive"
-          id="DndLiveRegion-10"
-          role="status"
-          style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
-        />
-      </div>
-      <div
-        class="HotbarSelector"
-      >
-        <i
-          class="Icon material interactive focusable"
-          tabindex="0"
-        >
-          <span
-            class="icon"
-            data-icon-name="arrow_left"
-          >
-            arrow_left
-          </span>
-        </i>
-        <div
-          class="HotbarIndex"
-        >
-          <div
-            class="badge Badge small clickable"
-            data-testid="hotbar-menu-badge-for-Default"
-            id="hotbarIndex"
-          >
-            1
-          </div>
-        </div>
-        <i
-          class="Icon material interactive focusable"
-          tabindex="0"
-        >
-          <span
-            class="icon"
-            data-icon-name="arrow_right"
-          >
-            arrow_right
-          </span>
-        </i>
-      </div>
-    </div>
-    <div
-      class="StatusBar"
-      data-testid="status-bar"
-    >
-      <div
-        class="leftSide"
-        data-testid="status-bar-left"
-      />
-      <div
-        class="rightSide"
-        data-testid="status-bar-right"
-      />
-    </div>
-  </div>
-</div>
-`;
-
-exports[`navigate to extension page > when extension navigates to route with parameters > renders 1`] = `
-<div>
-  <div
-    class="Notifications"
-  />
-  <div
-    class="ClusterManager"
-  >
-    <div
-      class="topBar"
-    >
-      <div
-        class="items"
-      >
-        <div
-          class="preventedDragging"
-        >
-          <i
-            class="Icon material interactive focusable"
-            data-testid="home-button"
-            tabindex="0"
-          >
-            <span
-              class="icon"
-              data-icon-name="home"
-            >
-              home
-            </span>
-          </i>
-        </div>
-        <div
-          class="size-sm"
-        />
-        <div
-          class="preventedDragging"
-        >
-          <i
-            class="Icon material interactive disabled focusable"
-            data-testid="history-back"
-          >
-            <span
-              class="icon"
-              data-icon-name="arrow_back"
-            >
-              arrow_back
-            </span>
-          </i>
-        </div>
-        <div
-          class="size-sm"
-        />
-        <div
-          class="preventedDragging"
-        >
-          <i
-            class="Icon material interactive disabled focusable"
-            data-testid="history-forward"
-          >
-            <span
-              class="icon"
-              data-icon-name="arrow_forward"
-            >
-              arrow_forward
-            </span>
-          </i>
-        </div>
-        <div
-          class="separator"
-        />
-      </div>
-    </div>
-    <main>
-      <div
-        id="lens-views"
-      />
-      <div>
-        <ul>
-          <li>
-            some-string-value-from-navigate
-          </li>
-          <li>
-            126
-          </li>
-          <li>
-            some-array-value-from-navigate
-          </li>
-        </ul>
-        <button
-          data-testid="button-to-change-page-parameters"
-          type="button"
-        >
-          Some button
-        </button>
-      </div>
-    </main>
-    <div
-      class="HotbarMenu flex flex-col"
-    >
-      <div
-        class="HotbarItems flex flex-col"
-      >
-        <div
-          class="HotbarCell animateDown"
-          index="0"
-        >
-          <div
-            aria-describedby="DndDescribedBy-7"
-            aria-disabled="false"
-            aria-roledescription="draggable"
-            role="button"
-            style="z-index: 12; position: absolute; opacity: 1; pointer-events: auto;"
-            tabindex="0"
-          >
-            <div
-              class="HotbarIcon contextMenuAvailable"
-            >
-              <div
-                class="Avatar rounded disabled avatar"
-                id="hotbarIcon-hotbar-icon-welcome-page-entity"
-                style="width: 40px; height: 40px; background: rgb(110, 77, 28);"
-              >
-                WP
-              </div>
-            </div>
-          </div>
-        </div>
-        <div
-          class="HotbarCell animateDown"
-          index="1"
-        >
-          <div
-            aria-describedby="DndDescribedBy-7"
-            aria-disabled="false"
-            aria-roledescription="draggable"
-            role="button"
-            style="z-index: 11; position: absolute; opacity: 1; pointer-events: auto;"
-            tabindex="0"
-          >
-            <div
-              class="HotbarIcon contextMenuAvailable"
-            >
-              <div
-                class="Avatar rounded disabled avatar"
-                id="hotbarIcon-hotbar-icon-catalog-entity"
-                style="width: 40px; height: 40px; background: rgb(36, 110, 28);"
-              >
-                Ca
-              </div>
-            </div>
-          </div>
-        </div>
-        <div
-          class="HotbarCell animateDown"
-          index="2"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="3"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="4"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="5"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="6"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="7"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="8"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="9"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="10"
-        />
-        <div
-          class="HotbarCell animateDown"
-          index="11"
-        />
-        <div
-          id="DndDescribedBy-7"
-          style="display: none;"
-        >
-          
-    To pick up a draggable item, press the space bar.
-    While dragging, use the arrow keys to move the item.
-    Press space again to drop the item in its new position, or press escape to cancel.
-  
-        </div>
-        <div
-          aria-atomic="true"
-          aria-live="assertive"
-          id="DndLiveRegion-7"
-          role="status"
-          style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
-        />
-      </div>
-      <div
-        class="HotbarSelector"
-      >
-        <i
-          class="Icon material interactive focusable"
-          tabindex="0"
-        >
-          <span
-            class="icon"
-            data-icon-name="arrow_left"
-          >
-            arrow_left
-          </span>
-        </i>
-        <div
-          class="HotbarIndex"
-        >
-          <div
-            class="badge Badge small clickable"
-            data-testid="hotbar-menu-badge-for-Default"
-            id="hotbarIndex"
-          >
-            1
-          </div>
-        </div>
-        <i
-          class="Icon material interactive focusable"
-          tabindex="0"
-        >
-          <span
-            class="icon"
-            data-icon-name="arrow_right"
-          >
-            arrow_right
-          </span>
-        </i>
-      </div>
-    </div>
-    <div
-      class="StatusBar"
-      data-testid="status-bar"
-    >
-      <div
-        class="leftSide"
-        data-testid="status-bar-left"
-      />
-      <div
-        class="rightSide"
-        data-testid="status-bar-right"
-      />
-    </div>
-  </div>
-</div>
-`;
-
-exports[`navigate to extension page > when extension navigates to route without parameters > renders 1`] = `
-<div>
-  <div
-    class="Notifications"
-  />
-  <div
-    class="ClusterManager"
-  >
-    <div
-      class="topBar"
-    >
-      <div
-        class="items"
-      >
-        <div
-          class="preventedDragging"
-        >
-          <i
-            class="Icon material interactive focusable"
-            data-testid="home-button"
-            tabindex="0"
-          >
-            <span
-              class="icon"
-              data-icon-name="home"
-            >
-              home
-            </span>
-          </i>
-        </div>
-        <div
-          class="size-sm"
-        />
-        <div
-          class="preventedDragging"
-        >
-          <i
-            class="Icon material interactive disabled focusable"
-            data-testid="history-back"
-          >
-            <span
-              class="icon"
-              data-icon-name="arrow_back"
-            >
-              arrow_back
-            </span>
-          </i>
-        </div>
-        <div
-          class="size-sm"
-        />
-        <div
-          class="preventedDragging"
-        >
-          <i
-            class="Icon material interactive disabled focusable"
-            data-testid="history-forward"
-          >
-            <span
-              class="icon"
-              data-icon-name="arrow_forward"
-            >
-              arrow_forward
-            </span>
-          </i>
-        </div>
-        <div
-          class="separator"
-        />
-      </div>
-    </div>
-    <main>
-      <div
-        id="lens-views"
-      />
-      <div>
-        <ul>
-          <li>
-            some-string-value
-          </li>
-          <li>
-            42
-          </li>
-          <li>
-            some-array-value,some-other-array-value
-          </li>
-        </ul>
-        <button
-          data-testid="button-to-change-page-parameters"
-          type="button"
-        >
-          Some button
-        </button>
-      </div>
-    </main>
-    <div
-      class="HotbarMenu flex flex-col"
-    >
-      <div
-        class="HotbarItems flex flex-col"
-      >
-        <div
-          class="HotbarCell animateDown"
-          index="0"
-        >
-          <div
             aria-describedby="DndDescribedBy-1"
             aria-disabled="false"
             aria-roledescription="draggable"
@@ -1237,6 +611,1235 @@ exports[`navigate to extension page > when extension navigates to route without 
 </div>
 `;
 
+exports[`navigate to extension page > when extension navigates to child route > renders 1`] = `
+<div>
+  <div
+    class="Notifications"
+  />
+  <div
+    class="ClusterManager"
+  >
+    <div
+      class="topBar"
+    >
+      <div
+        class="items"
+      >
+        <div
+          class="preventedDragging"
+        >
+          <i
+            class="Icon material interactive focusable"
+            data-testid="home-button"
+            tabindex="0"
+          >
+            <span
+              class="icon"
+              data-icon-name="home"
+            >
+              home
+            </span>
+          </i>
+        </div>
+        <div
+          class="size-sm"
+        />
+        <div
+          class="preventedDragging"
+        >
+          <i
+            class="Icon material interactive disabled focusable"
+            data-testid="history-back"
+          >
+            <span
+              class="icon"
+              data-icon-name="arrow_back"
+            >
+              arrow_back
+            </span>
+          </i>
+        </div>
+        <div
+          class="size-sm"
+        />
+        <div
+          class="preventedDragging"
+        >
+          <i
+            class="Icon material interactive disabled focusable"
+            data-testid="history-forward"
+          >
+            <span
+              class="icon"
+              data-icon-name="arrow_forward"
+            >
+              arrow_forward
+            </span>
+          </i>
+        </div>
+        <div
+          class="separator"
+        />
+      </div>
+    </div>
+    <div
+      class="tabBar"
+      data-testid="app-tab-bar"
+    >
+      <div
+        aria-label="Open tabs"
+        class="tabList"
+        role="tablist"
+      >
+        <div
+          aria-describedby="DndDescribedBy-20"
+          aria-disabled="false"
+          aria-roledescription="sortable"
+          aria-selected="true"
+          class="tabItem active"
+          data-tab-active="true"
+          data-tab-ephemeral="true"
+          data-tab-pinned="false"
+          data-testid="app-tab-some-irrelevant-random-id"
+          id="app-tab-some-irrelevant-random-id"
+          role="tab"
+          style="transition: transform 0ms linear;"
+          tabindex="0"
+        >
+          <i
+            class="Icon tabIcon material focusable"
+            style="--size: 14px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="extension"
+            >
+              extension
+            </span>
+          </i>
+          <span
+            class="title ephemeral"
+          >
+            Some Child Page Id
+          </span>
+          <span
+            aria-label="Close Some Child Page Id"
+            class="closeButton"
+            data-testid="app-tab-close-some-irrelevant-random-id"
+            role="button"
+            tabindex="-1"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 13px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="close"
+              >
+                close
+              </span>
+            </i>
+            <div>
+              Close (⌘W)
+            </div>
+          </span>
+        </div>
+        <div
+          id="DndDescribedBy-20"
+          style="display: none;"
+        >
+          
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+        </div>
+        <div
+          aria-atomic="true"
+          aria-live="assertive"
+          id="DndLiveRegion-20"
+          role="status"
+          style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+        />
+      </div>
+      <div
+        class="actions"
+      >
+        <button
+          aria-label="New Tab"
+          class="actionButton"
+          data-testid="tab-bar-new-tab"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="add"
+            >
+              add
+            </span>
+          </i>
+          <div>
+            New Tab (⌘T)
+          </div>
+        </button>
+        <button
+          aria-label="Toggle contextual tab filtering"
+          aria-pressed="false"
+          class="actionButton"
+          data-testid="tab-bar-contextual-filter"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 15px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="filter_list"
+            >
+              filter_list
+            </span>
+          </i>
+          <div>
+            Filter tabs by active context
+          </div>
+        </button>
+        <button
+          aria-label="All open tabs"
+          class="actionButton"
+          data-testid="tab-bar-all-tabs-menu"
+          id="app-tab-bar-all-tabs-trigger"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="expand_more"
+            >
+              expand_more
+            </span>
+          </i>
+          <div>
+            All open tabs
+          </div>
+        </button>
+      </div>
+    </div>
+    <main>
+      <div
+        id="lens-views"
+      />
+      <div>
+        Child page
+      </div>
+    </main>
+    <div
+      class="HotbarMenu flex flex-col"
+    >
+      <div
+        class="HotbarItems flex flex-col"
+      >
+        <div
+          class="HotbarCell animateDown"
+          index="0"
+        >
+          <div
+            aria-describedby="DndDescribedBy-21"
+            aria-disabled="false"
+            aria-roledescription="draggable"
+            role="button"
+            style="z-index: 12; position: absolute; opacity: 1; pointer-events: auto;"
+            tabindex="0"
+          >
+            <div
+              class="HotbarIcon contextMenuAvailable"
+            >
+              <div
+                class="Avatar rounded disabled avatar"
+                id="hotbarIcon-hotbar-icon-welcome-page-entity"
+                style="width: 40px; height: 40px; background: rgb(110, 77, 28);"
+              >
+                WP
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="HotbarCell animateDown"
+          index="1"
+        >
+          <div
+            aria-describedby="DndDescribedBy-21"
+            aria-disabled="false"
+            aria-roledescription="draggable"
+            role="button"
+            style="z-index: 11; position: absolute; opacity: 1; pointer-events: auto;"
+            tabindex="0"
+          >
+            <div
+              class="HotbarIcon contextMenuAvailable"
+            >
+              <div
+                class="Avatar rounded disabled avatar"
+                id="hotbarIcon-hotbar-icon-catalog-entity"
+                style="width: 40px; height: 40px; background: rgb(36, 110, 28);"
+              >
+                Ca
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="HotbarCell animateDown"
+          index="2"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="3"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="4"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="5"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="6"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="7"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="8"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="9"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="10"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="11"
+        />
+        <div
+          id="DndDescribedBy-21"
+          style="display: none;"
+        >
+          
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+        </div>
+        <div
+          aria-atomic="true"
+          aria-live="assertive"
+          id="DndLiveRegion-21"
+          role="status"
+          style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+        />
+      </div>
+      <div
+        class="HotbarSelector"
+      >
+        <i
+          class="Icon material interactive focusable"
+          tabindex="0"
+        >
+          <span
+            class="icon"
+            data-icon-name="arrow_left"
+          >
+            arrow_left
+          </span>
+        </i>
+        <div
+          class="HotbarIndex"
+        >
+          <div
+            class="badge Badge small clickable"
+            data-testid="hotbar-menu-badge-for-Default"
+            id="hotbarIndex"
+          >
+            1
+          </div>
+        </div>
+        <i
+          class="Icon material interactive focusable"
+          tabindex="0"
+        >
+          <span
+            class="icon"
+            data-icon-name="arrow_right"
+          >
+            arrow_right
+          </span>
+        </i>
+      </div>
+    </div>
+    <div
+      class="StatusBar"
+      data-testid="status-bar"
+    >
+      <div
+        class="leftSide"
+        data-testid="status-bar-left"
+      />
+      <div
+        class="rightSide"
+        data-testid="status-bar-right"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`navigate to extension page > when extension navigates to route with parameters > renders 1`] = `
+<div>
+  <div
+    class="Notifications"
+  />
+  <div
+    class="ClusterManager"
+  >
+    <div
+      class="topBar"
+    >
+      <div
+        class="items"
+      >
+        <div
+          class="preventedDragging"
+        >
+          <i
+            class="Icon material interactive focusable"
+            data-testid="home-button"
+            tabindex="0"
+          >
+            <span
+              class="icon"
+              data-icon-name="home"
+            >
+              home
+            </span>
+          </i>
+        </div>
+        <div
+          class="size-sm"
+        />
+        <div
+          class="preventedDragging"
+        >
+          <i
+            class="Icon material interactive disabled focusable"
+            data-testid="history-back"
+          >
+            <span
+              class="icon"
+              data-icon-name="arrow_back"
+            >
+              arrow_back
+            </span>
+          </i>
+        </div>
+        <div
+          class="size-sm"
+        />
+        <div
+          class="preventedDragging"
+        >
+          <i
+            class="Icon material interactive disabled focusable"
+            data-testid="history-forward"
+          >
+            <span
+              class="icon"
+              data-icon-name="arrow_forward"
+            >
+              arrow_forward
+            </span>
+          </i>
+        </div>
+        <div
+          class="separator"
+        />
+      </div>
+    </div>
+    <div
+      class="tabBar"
+      data-testid="app-tab-bar"
+    >
+      <div
+        aria-label="Open tabs"
+        class="tabList"
+        role="tablist"
+      >
+        <div
+          aria-describedby="DndDescribedBy-14"
+          aria-disabled="false"
+          aria-roledescription="sortable"
+          aria-selected="true"
+          class="tabItem active"
+          data-tab-active="true"
+          data-tab-ephemeral="true"
+          data-tab-pinned="false"
+          data-testid="app-tab-some-irrelevant-random-id"
+          id="app-tab-some-irrelevant-random-id"
+          role="tab"
+          style="transition: transform 0ms linear;"
+          tabindex="0"
+        >
+          <i
+            class="Icon tabIcon material focusable"
+            style="--size: 14px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="extension"
+            >
+              extension
+            </span>
+          </i>
+          <span
+            class="title ephemeral"
+          >
+            Some Extension Name
+          </span>
+          <span
+            aria-label="Close Some Extension Name"
+            class="closeButton"
+            data-testid="app-tab-close-some-irrelevant-random-id"
+            role="button"
+            tabindex="-1"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 13px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="close"
+              >
+                close
+              </span>
+            </i>
+            <div>
+              Close (⌘W)
+            </div>
+          </span>
+        </div>
+        <div
+          id="DndDescribedBy-14"
+          style="display: none;"
+        >
+          
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+        </div>
+        <div
+          aria-atomic="true"
+          aria-live="assertive"
+          id="DndLiveRegion-14"
+          role="status"
+          style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+        />
+      </div>
+      <div
+        class="actions"
+      >
+        <button
+          aria-label="New Tab"
+          class="actionButton"
+          data-testid="tab-bar-new-tab"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="add"
+            >
+              add
+            </span>
+          </i>
+          <div>
+            New Tab (⌘T)
+          </div>
+        </button>
+        <button
+          aria-label="Toggle contextual tab filtering"
+          aria-pressed="false"
+          class="actionButton"
+          data-testid="tab-bar-contextual-filter"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 15px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="filter_list"
+            >
+              filter_list
+            </span>
+          </i>
+          <div>
+            Filter tabs by active context
+          </div>
+        </button>
+        <button
+          aria-label="All open tabs"
+          class="actionButton"
+          data-testid="tab-bar-all-tabs-menu"
+          id="app-tab-bar-all-tabs-trigger"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="expand_more"
+            >
+              expand_more
+            </span>
+          </i>
+          <div>
+            All open tabs
+          </div>
+        </button>
+      </div>
+    </div>
+    <main>
+      <div
+        id="lens-views"
+      />
+      <div>
+        <ul>
+          <li>
+            some-string-value-from-navigate
+          </li>
+          <li>
+            126
+          </li>
+          <li>
+            some-array-value-from-navigate
+          </li>
+        </ul>
+        <button
+          data-testid="button-to-change-page-parameters"
+          type="button"
+        >
+          Some button
+        </button>
+      </div>
+    </main>
+    <div
+      class="HotbarMenu flex flex-col"
+    >
+      <div
+        class="HotbarItems flex flex-col"
+      >
+        <div
+          class="HotbarCell animateDown"
+          index="0"
+        >
+          <div
+            aria-describedby="DndDescribedBy-15"
+            aria-disabled="false"
+            aria-roledescription="draggable"
+            role="button"
+            style="z-index: 12; position: absolute; opacity: 1; pointer-events: auto;"
+            tabindex="0"
+          >
+            <div
+              class="HotbarIcon contextMenuAvailable"
+            >
+              <div
+                class="Avatar rounded disabled avatar"
+                id="hotbarIcon-hotbar-icon-welcome-page-entity"
+                style="width: 40px; height: 40px; background: rgb(110, 77, 28);"
+              >
+                WP
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="HotbarCell animateDown"
+          index="1"
+        >
+          <div
+            aria-describedby="DndDescribedBy-15"
+            aria-disabled="false"
+            aria-roledescription="draggable"
+            role="button"
+            style="z-index: 11; position: absolute; opacity: 1; pointer-events: auto;"
+            tabindex="0"
+          >
+            <div
+              class="HotbarIcon contextMenuAvailable"
+            >
+              <div
+                class="Avatar rounded disabled avatar"
+                id="hotbarIcon-hotbar-icon-catalog-entity"
+                style="width: 40px; height: 40px; background: rgb(36, 110, 28);"
+              >
+                Ca
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="HotbarCell animateDown"
+          index="2"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="3"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="4"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="5"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="6"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="7"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="8"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="9"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="10"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="11"
+        />
+        <div
+          id="DndDescribedBy-15"
+          style="display: none;"
+        >
+          
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+        </div>
+        <div
+          aria-atomic="true"
+          aria-live="assertive"
+          id="DndLiveRegion-15"
+          role="status"
+          style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+        />
+      </div>
+      <div
+        class="HotbarSelector"
+      >
+        <i
+          class="Icon material interactive focusable"
+          tabindex="0"
+        >
+          <span
+            class="icon"
+            data-icon-name="arrow_left"
+          >
+            arrow_left
+          </span>
+        </i>
+        <div
+          class="HotbarIndex"
+        >
+          <div
+            class="badge Badge small clickable"
+            data-testid="hotbar-menu-badge-for-Default"
+            id="hotbarIndex"
+          >
+            1
+          </div>
+        </div>
+        <i
+          class="Icon material interactive focusable"
+          tabindex="0"
+        >
+          <span
+            class="icon"
+            data-icon-name="arrow_right"
+          >
+            arrow_right
+          </span>
+        </i>
+      </div>
+    </div>
+    <div
+      class="StatusBar"
+      data-testid="status-bar"
+    >
+      <div
+        class="leftSide"
+        data-testid="status-bar-left"
+      />
+      <div
+        class="rightSide"
+        data-testid="status-bar-right"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`navigate to extension page > when extension navigates to route without parameters > renders 1`] = `
+<div>
+  <div
+    class="Notifications"
+  />
+  <div
+    class="ClusterManager"
+  >
+    <div
+      class="topBar"
+    >
+      <div
+        class="items"
+      >
+        <div
+          class="preventedDragging"
+        >
+          <i
+            class="Icon material interactive focusable"
+            data-testid="home-button"
+            tabindex="0"
+          >
+            <span
+              class="icon"
+              data-icon-name="home"
+            >
+              home
+            </span>
+          </i>
+        </div>
+        <div
+          class="size-sm"
+        />
+        <div
+          class="preventedDragging"
+        >
+          <i
+            class="Icon material interactive disabled focusable"
+            data-testid="history-back"
+          >
+            <span
+              class="icon"
+              data-icon-name="arrow_back"
+            >
+              arrow_back
+            </span>
+          </i>
+        </div>
+        <div
+          class="size-sm"
+        />
+        <div
+          class="preventedDragging"
+        >
+          <i
+            class="Icon material interactive disabled focusable"
+            data-testid="history-forward"
+          >
+            <span
+              class="icon"
+              data-icon-name="arrow_forward"
+            >
+              arrow_forward
+            </span>
+          </i>
+        </div>
+        <div
+          class="separator"
+        />
+      </div>
+    </div>
+    <div
+      class="tabBar"
+      data-testid="app-tab-bar"
+    >
+      <div
+        aria-label="Open tabs"
+        class="tabList"
+        role="tablist"
+      >
+        <div
+          aria-describedby="DndDescribedBy-2"
+          aria-disabled="false"
+          aria-roledescription="sortable"
+          aria-selected="true"
+          class="tabItem active"
+          data-tab-active="true"
+          data-tab-ephemeral="true"
+          data-tab-pinned="false"
+          data-testid="app-tab-some-irrelevant-random-id"
+          id="app-tab-some-irrelevant-random-id"
+          role="tab"
+          style="transition: transform 0ms linear;"
+          tabindex="0"
+        >
+          <i
+            class="Icon tabIcon material focusable"
+            style="--size: 14px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="extension"
+            >
+              extension
+            </span>
+          </i>
+          <span
+            class="title ephemeral"
+          >
+            Some Extension Name
+          </span>
+          <span
+            aria-label="Close Some Extension Name"
+            class="closeButton"
+            data-testid="app-tab-close-some-irrelevant-random-id"
+            role="button"
+            tabindex="-1"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 13px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="close"
+              >
+                close
+              </span>
+            </i>
+            <div>
+              Close (⌘W)
+            </div>
+          </span>
+        </div>
+        <div
+          id="DndDescribedBy-2"
+          style="display: none;"
+        >
+          
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+        </div>
+        <div
+          aria-atomic="true"
+          aria-live="assertive"
+          id="DndLiveRegion-2"
+          role="status"
+          style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+        />
+      </div>
+      <div
+        class="actions"
+      >
+        <button
+          aria-label="New Tab"
+          class="actionButton"
+          data-testid="tab-bar-new-tab"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="add"
+            >
+              add
+            </span>
+          </i>
+          <div>
+            New Tab (⌘T)
+          </div>
+        </button>
+        <button
+          aria-label="Toggle contextual tab filtering"
+          aria-pressed="false"
+          class="actionButton"
+          data-testid="tab-bar-contextual-filter"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 15px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="filter_list"
+            >
+              filter_list
+            </span>
+          </i>
+          <div>
+            Filter tabs by active context
+          </div>
+        </button>
+        <button
+          aria-label="All open tabs"
+          class="actionButton"
+          data-testid="tab-bar-all-tabs-menu"
+          id="app-tab-bar-all-tabs-trigger"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="expand_more"
+            >
+              expand_more
+            </span>
+          </i>
+          <div>
+            All open tabs
+          </div>
+        </button>
+      </div>
+    </div>
+    <main>
+      <div
+        id="lens-views"
+      />
+      <div>
+        <ul>
+          <li>
+            some-string-value
+          </li>
+          <li>
+            42
+          </li>
+          <li>
+            some-array-value,some-other-array-value
+          </li>
+        </ul>
+        <button
+          data-testid="button-to-change-page-parameters"
+          type="button"
+        >
+          Some button
+        </button>
+      </div>
+    </main>
+    <div
+      class="HotbarMenu flex flex-col"
+    >
+      <div
+        class="HotbarItems flex flex-col"
+      >
+        <div
+          class="HotbarCell animateDown"
+          index="0"
+        >
+          <div
+            aria-describedby="DndDescribedBy-3"
+            aria-disabled="false"
+            aria-roledescription="draggable"
+            role="button"
+            style="z-index: 12; position: absolute; opacity: 1; pointer-events: auto;"
+            tabindex="0"
+          >
+            <div
+              class="HotbarIcon contextMenuAvailable"
+            >
+              <div
+                class="Avatar rounded disabled avatar"
+                id="hotbarIcon-hotbar-icon-welcome-page-entity"
+                style="width: 40px; height: 40px; background: rgb(110, 77, 28);"
+              >
+                WP
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="HotbarCell animateDown"
+          index="1"
+        >
+          <div
+            aria-describedby="DndDescribedBy-3"
+            aria-disabled="false"
+            aria-roledescription="draggable"
+            role="button"
+            style="z-index: 11; position: absolute; opacity: 1; pointer-events: auto;"
+            tabindex="0"
+          >
+            <div
+              class="HotbarIcon contextMenuAvailable"
+            >
+              <div
+                class="Avatar rounded disabled avatar"
+                id="hotbarIcon-hotbar-icon-catalog-entity"
+                style="width: 40px; height: 40px; background: rgb(36, 110, 28);"
+              >
+                Ca
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="HotbarCell animateDown"
+          index="2"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="3"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="4"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="5"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="6"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="7"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="8"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="9"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="10"
+        />
+        <div
+          class="HotbarCell animateDown"
+          index="11"
+        />
+        <div
+          id="DndDescribedBy-3"
+          style="display: none;"
+        >
+          
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+        </div>
+        <div
+          aria-atomic="true"
+          aria-live="assertive"
+          id="DndLiveRegion-3"
+          role="status"
+          style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+        />
+      </div>
+      <div
+        class="HotbarSelector"
+      >
+        <i
+          class="Icon material interactive focusable"
+          tabindex="0"
+        >
+          <span
+            class="icon"
+            data-icon-name="arrow_left"
+          >
+            arrow_left
+          </span>
+        </i>
+        <div
+          class="HotbarIndex"
+        >
+          <div
+            class="badge Badge small clickable"
+            data-testid="hotbar-menu-badge-for-Default"
+            id="hotbarIndex"
+          >
+            1
+          </div>
+        </div>
+        <i
+          class="Icon material interactive focusable"
+          tabindex="0"
+        >
+          <span
+            class="icon"
+            data-icon-name="arrow_right"
+          >
+            arrow_right
+          </span>
+        </i>
+      </div>
+    </div>
+    <div
+      class="StatusBar"
+      data-testid="status-bar"
+    >
+      <div
+        class="leftSide"
+        data-testid="status-bar-left"
+      />
+      <div
+        class="rightSide"
+        data-testid="status-bar-right"
+      />
+    </div>
+  </div>
+</div>
+`;
+
 exports[`navigate to extension page > when extension navigates to route without parameters > when changing page parameters > renders 1`] = `
 <div>
   <div
@@ -1308,6 +1911,157 @@ exports[`navigate to extension page > when extension navigates to route without 
         />
       </div>
     </div>
+    <div
+      class="tabBar"
+      data-testid="app-tab-bar"
+    >
+      <div
+        aria-label="Open tabs"
+        class="tabList"
+        role="tablist"
+      >
+        <div
+          aria-describedby="DndDescribedBy-8"
+          aria-disabled="false"
+          aria-roledescription="sortable"
+          aria-selected="true"
+          class="tabItem active"
+          data-tab-active="true"
+          data-tab-ephemeral="true"
+          data-tab-pinned="false"
+          data-testid="app-tab-some-irrelevant-random-id"
+          id="app-tab-some-irrelevant-random-id"
+          role="tab"
+          style="transition: transform 0ms linear;"
+          tabindex="0"
+        >
+          <i
+            class="Icon tabIcon material focusable"
+            style="--size: 14px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="extension"
+            >
+              extension
+            </span>
+          </i>
+          <span
+            class="title ephemeral"
+          >
+            Some Extension Name
+          </span>
+          <span
+            aria-label="Close Some Extension Name"
+            class="closeButton"
+            data-testid="app-tab-close-some-irrelevant-random-id"
+            role="button"
+            tabindex="-1"
+          >
+            <i
+              class="Icon material focusable"
+              style="--size: 13px;"
+            >
+              <span
+                class="icon"
+                data-icon-name="close"
+              >
+                close
+              </span>
+            </i>
+            <div>
+              Close (⌘W)
+            </div>
+          </span>
+        </div>
+        <div
+          id="DndDescribedBy-8"
+          style="display: none;"
+        >
+          
+    To pick up a draggable item, press the space bar.
+    While dragging, use the arrow keys to move the item.
+    Press space again to drop the item in its new position, or press escape to cancel.
+  
+        </div>
+        <div
+          aria-atomic="true"
+          aria-live="assertive"
+          id="DndLiveRegion-8"
+          role="status"
+          style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
+        />
+      </div>
+      <div
+        class="actions"
+      >
+        <button
+          aria-label="New Tab"
+          class="actionButton"
+          data-testid="tab-bar-new-tab"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="add"
+            >
+              add
+            </span>
+          </i>
+          <div>
+            New Tab (⌘T)
+          </div>
+        </button>
+        <button
+          aria-label="Toggle contextual tab filtering"
+          aria-pressed="false"
+          class="actionButton"
+          data-testid="tab-bar-contextual-filter"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 15px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="filter_list"
+            >
+              filter_list
+            </span>
+          </i>
+          <div>
+            Filter tabs by active context
+          </div>
+        </button>
+        <button
+          aria-label="All open tabs"
+          class="actionButton"
+          data-testid="tab-bar-all-tabs-menu"
+          id="app-tab-bar-all-tabs-trigger"
+          type="button"
+        >
+          <i
+            class="Icon material focusable"
+            style="--size: 16px;"
+          >
+            <span
+              class="icon"
+              data-icon-name="expand_more"
+            >
+              expand_more
+            </span>
+          </i>
+          <div>
+            All open tabs
+          </div>
+        </button>
+      </div>
+    </div>
     <main>
       <div
         id="lens-views"
@@ -1343,7 +2097,7 @@ exports[`navigate to extension page > when extension navigates to route without 
           index="0"
         >
           <div
-            aria-describedby="DndDescribedBy-4"
+            aria-describedby="DndDescribedBy-9"
             aria-disabled="false"
             aria-roledescription="draggable"
             role="button"
@@ -1368,7 +2122,7 @@ exports[`navigate to extension page > when extension navigates to route without 
           index="1"
         >
           <div
-            aria-describedby="DndDescribedBy-4"
+            aria-describedby="DndDescribedBy-9"
             aria-disabled="false"
             aria-roledescription="draggable"
             role="button"
@@ -1429,7 +2183,7 @@ exports[`navigate to extension page > when extension navigates to route without 
           index="11"
         />
         <div
-          id="DndDescribedBy-4"
+          id="DndDescribedBy-9"
           style="display: none;"
         >
           
@@ -1441,7 +2195,7 @@ exports[`navigate to extension page > when extension navigates to route without 
         <div
           aria-atomic="true"
           aria-live="assertive"
-          id="DndLiveRegion-4"
+          id="DndLiveRegion-9"
           role="status"
           style="position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; border: 0px; padding: 0px; overflow: hidden; clip: rect(0px 0px 0px 0px); clip-path: inset(100%); white-space: nowrap;"
         />

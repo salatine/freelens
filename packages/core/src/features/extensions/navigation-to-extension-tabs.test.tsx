@@ -3,7 +3,7 @@
  * Licensed under MIT License. See LICENSE in root directory for more information.
  */
 
-import { act, fireEvent } from "@testing-library/react";
+import { act, fireEvent, within } from "@testing-library/react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import navigateToExtensionsInjectable from "../../common/front-end-routing/routes/extensions/navigate-to-extensions.injectable";
 import internalCommandsInjectable from "../../renderer/components/command-palette/registered-commands/internal-commands.injectable";
@@ -26,7 +26,8 @@ describe("extensions - navigation to the tabs", () => {
   const windowDi = () => builder.applicationWindow.only.di;
   const currentPath = () => windowDi().inject(currentPathInjectable).get();
   const shownTab = () => {
-    const selected = rendered.queryByRole("tab", { selected: true })?.textContent;
+    const extensionsPage = rendered.getByTestId("extensions-page");
+    const selected = within(extensionsPage).queryByRole("tab", { selected: true })?.textContent;
     const marketplaceShown = rendered.queryByTestId("marketplace-extensions") !== null;
 
     // The tab that is marked must be the one whose content is shown.

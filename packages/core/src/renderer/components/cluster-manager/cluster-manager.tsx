@@ -12,6 +12,9 @@ import { withInjectables } from "@ogre-tools/injectable-react";
 import { observer } from "mobx-react";
 import React from "react";
 import welcomeRouteInjectable from "../../../common/front-end-routing/routes/welcome/welcome-route.injectable";
+import { TabBar } from "../../../features/tabs/renderer/components/tab-bar";
+import watchRootFrameTabsInjectable from "../../../features/tabs/renderer/root-frame-tab-sync.injectable";
+import registerTabsKeyboardShortcutsInjectable from "../../../features/tabs/renderer/tabs-keyboard-shortcuts.injectable";
 import userPreferencesStateInjectable from "../../../features/user-preferences/common/state.injectable";
 import watchForGeneralEntityNavigationInjectable from "../../api/helpers/watch-for-general-entity-navigation.injectable";
 import currentPathInjectable from "../../routes/current-path.injectable";
@@ -23,6 +26,8 @@ import { StatusBar } from "../status-bar/status-bar";
 
 import type { IComputedValue } from "mobx";
 
+import type { WatchRootFrameTabs } from "../../../features/tabs/renderer/root-frame-tab-sync.injectable";
+import type { RegisterTabsKeyboardShortcuts } from "../../../features/tabs/renderer/tabs-keyboard-shortcuts.injectable";
 import type { UserPreferencesState } from "../../../features/user-preferences/common/state.injectable";
 import type { WatchForGeneralEntityNavigation } from "../../api/helpers/watch-for-general-entity-navigation.injectable";
 
@@ -30,6 +35,8 @@ interface Dependencies {
   currentRouteComponent: IComputedValue<React.ElementType | undefined>;
   welcomeUrl: string;
   watchForGeneralEntityNavigation: WatchForGeneralEntityNavigation;
+  watchRootFrameTabs: WatchRootFrameTabs;
+  registerTabsKeyboardShortcuts: RegisterTabsKeyboardShortcuts;
   currentPath: IComputedValue<string>;
   userPreferencesState: UserPreferencesState;
 }
@@ -39,7 +46,11 @@ class NonInjectedClusterManager extends React.Component<Dependencies> {
   private readonly disposers: (() => void)[] = [];
 
   componentDidMount() {
-    this.disposers.push(this.props.watchForGeneralEntityNavigation());
+    this.disposers.push(
+      this.props.watchForGeneralEntityNavigation(),
+      this.props.watchRootFrameTabs(),
+      this.props.registerTabsKeyboardShortcuts(),
+    );
   }
 
   componentWillUnmount() {
@@ -73,6 +84,7 @@ class NonInjectedClusterManager extends React.Component<Dependencies> {
     return (
       <div className={cssNames("ClusterManager", { hotbarAutoHide: this.props.userPreferencesState.hotbarAutoHide })}>
         <TopBar />
+        <TabBar />
         <main>
           <div id="lens-views" />
           {this.renderMainComponent()}
@@ -91,6 +103,8 @@ export const ClusterManager = withInjectables<Dependencies>(NonInjectedClusterMa
     currentRouteComponent: di.inject(currentRouteComponentInjectable),
     welcomeUrl: buildURL(di.inject(welcomeRouteInjectable).path),
     watchForGeneralEntityNavigation: di.inject(watchForGeneralEntityNavigationInjectable),
+    watchRootFrameTabs: di.inject(watchRootFrameTabsInjectable),
+    registerTabsKeyboardShortcuts: di.inject(registerTabsKeyboardShortcutsInjectable),
     currentPath: di.inject(currentPathInjectable),
     userPreferencesState: di.inject(userPreferencesStateInjectable),
   }),

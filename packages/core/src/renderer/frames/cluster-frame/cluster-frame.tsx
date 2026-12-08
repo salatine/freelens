@@ -11,6 +11,8 @@ import { computedInjectManyInjectionToken } from "@ogre-tools/injectable-extensi
 import { withInjectables } from "@ogre-tools/injectable-react";
 import { Observer, observer } from "mobx-react";
 import { useEffect } from "react";
+import watchClusterFrameTabsInjectable from "../../../features/tabs/renderer/cluster-frame-tab-sync.injectable";
+import registerTabsKeyboardShortcutsInjectable from "../../../features/tabs/renderer/tabs-keyboard-shortcuts.injectable";
 import namespaceStoreInjectable from "../../components/namespaces/store.injectable";
 import subscribeStoresInjectable from "../../kube-watch-api/subscribe-stores.injectable";
 import watchHistoryStateInjectable from "../../remote-helpers/watch-history-state.injectable";
@@ -19,6 +21,8 @@ import type { ClusterFrameChildComponent } from "@freelensapp/react-application"
 
 import type { IComputedValue } from "mobx";
 
+import type { WatchClusterFrameTabs } from "../../../features/tabs/renderer/cluster-frame-tab-sync.injectable";
+import type { RegisterTabsKeyboardShortcuts } from "../../../features/tabs/renderer/tabs-keyboard-shortcuts.injectable";
 import type { NamespaceStore } from "../../components/namespaces/store";
 import type { SubscribeStores } from "../../kube-watch-api/kube-watch-api";
 
@@ -27,11 +31,29 @@ interface Dependencies {
   subscribeStores: SubscribeStores;
   childComponents: IComputedValue<ClusterFrameChildComponent[]>;
   watchHistoryState: () => () => void;
+  watchClusterFrameTabs: WatchClusterFrameTabs;
+  registerTabsKeyboardShortcuts: RegisterTabsKeyboardShortcuts;
 }
 
 const NonInjectedClusterFrame = observer(
-  ({ namespaceStore, subscribeStores, childComponents, watchHistoryState }: Dependencies) => {
-    useEffect(() => disposer(subscribeStores([namespaceStore]), watchHistoryState()), []);
+  ({
+    namespaceStore,
+    subscribeStores,
+    childComponents,
+    watchHistoryState,
+    watchClusterFrameTabs,
+    registerTabsKeyboardShortcuts,
+  }: Dependencies) => {
+    useEffect(
+      () =>
+        disposer(
+          subscribeStores([namespaceStore]),
+          watchHistoryState(),
+          watchClusterFrameTabs(),
+          registerTabsKeyboardShortcuts(),
+        ),
+      [],
+    );
 
     return (
       <ErrorBoundary>
@@ -52,6 +74,8 @@ export const ClusterFrame = withInjectables<Dependencies>(NonInjectedClusterFram
       subscribeStores: di.inject(subscribeStoresInjectable),
       childComponents: computedInjectMany(clusterFrameChildComponentInjectionToken),
       watchHistoryState: di.inject(watchHistoryStateInjectable),
+      watchClusterFrameTabs: di.inject(watchClusterFrameTabsInjectable),
+      registerTabsKeyboardShortcuts: di.inject(registerTabsKeyboardShortcutsInjectable),
     };
   },
 });
