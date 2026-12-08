@@ -1,0 +1,178 @@
+name: Build AppImage
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  build-appimage:
+    name: Build Linux AppImage (x64)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+
+    env:
+      DO_NOT_TRACK: "1"
+      ELECTRON_BUILDER_CACHE: ${{ github.workspace }}/.cache/electron-builder
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up mise
+        uses: jdx/mise-action@v5
+        with:
+          version: 2026.11.11
+          install_args: yq pnpm
+
+      - name: Setup node
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+
+      - name: Get pnpm cache directory
+        shell: bash
+        run: |
+          pnpm_cache_dir="$(pnpm store path)"
+          echo "pnpm_cache_dir=${pnpm_cache_dir}" | tee -a "${GITHUB_ENV}"
+
+      - name: Use pnpm cache
+        uses: actions/cache@v6
+        with:
+          path: ${{ env.pnpm_cache_dir }}
+          key: ubuntu-24.04-x64-node-${{ hashFiles('pnpm-lock.yaml') }}
+          restore-keys: |
+            ubuntu-24.04-x64-node-
+
+      - name: Disable pre post scripts for pnpm
+        shell: bash
+        run: pnpm config set enablePrePostScripts false --location project
+
+      - name: Get Electron and Electron Builder versions
+        shell: bash
+        run: |
+          electron_version=$(yq ea -r '[.importers.freelens.devDependencies.electron.version | select(. != null)] | .[0] // error("electron not found in pnpm-lock.yaml") | split("(") | .[0]' pnpm-lock.yaml)
+          electron_builder_version=$(yq ea -r '[.importers.freelens.devDependencies.electron-builder.version | select(. != null)] | .[0] // error("electron-builder not found in pnpm-lock.yaml") | split("(") | .[0]' pnpm-lock.yaml)
+          echo "electron_version=${electron_version}" | tee -a "${GITHUB_ENV}"
+          echo "electron_builder_version=${electron_builder_version}" | tee -a "${GITHUB_ENV}"
+          echo "electron_cache_dir=$HOME/.cache/electron" | tee -a "${GITHUB_ENV}"
+
+      - name: Restore Electron cache
+        id: electron-cache-restore
+        uses: actions/cache/restore@v6
+        with:
+          path: ${{ env.electron_cache_dir }}
+          key: ubuntu-24.04-x64-electron-${{ env.electron_version }}
+          restore-keys: |
+            ubuntu-24.04-x64-electron-
+
+      - name: Restore Electron Builder cache
+        id: electron-builder-cache-restore
+        uses: actions/cache/restore@v6
+        with:
+          path: ${{ env.ELECTRON_BUILDER_CACHE }}
+          key: ubuntu-24.04-x64-electron-builder-${{ env.electron_builder_version }}
+          restore-keys: |
+            ubuntu-24.04-x64-electron-builder-
+
+      - name: Restore bundled binaries cache
+        id: binaries-cache-restore
+        uses: actions/cache/restore@v6
+        with:
+          path: freelens/binaries
+          key: ${{ runner.os }}-${{ runner.arch }}-binaries-${{ hashFiles('freelens/binaries.lock.json') }}
+          restore-keys: |
+            ${{ runner.os }}-${{ runner.arch }}-binaries-
+
+      - name: Install pnpm dependencies
+        id: install-pnpm
+        shell: bash
+        run: pnpm install --color=always --prefer-offline --frozen-lockfile
+        continue-on-error: true
+
+      - name: Install pnpm dependencies (retry)
+        if: steps.install-pnpm.outcome == 'failure'
+        shell: bash
+        run: pnpm install --color=always --prefer-offline --frozen-lockfile
+
+      - name: Install Electron binary
+        shell: bash
+        working-directory: freelens
+        env:
+          electron_config_cache: ${{ env.electron_cache_dir }}
+        run: node "$(node -p "require.resolve('electron/install.js')")"
+
+      - name: Seed Electron checksums
+        shell: bash
+        working-directory: freelens
+        run: |-
+          mkdir -p "$electron_cache_dir"
+          node -e '
+            const checksums = require("electron/checksums.json");
+            const lines = Object.entries(checksums).map(([file, sha256]) => `${sha256} *${file}\n`);
+            require("node:fs").writeFileSync(process.argv[1], lines.join(""));
+          ' "$electron_cache_dir/SHASUMS256.txt-$electron_version"
+
+      - name: Build packages
+        run: pnpm --color=always --stream build
+
+      - name: Build extra resources
+        id: build-resources
+        run: pnpm --color=always build:resources
+        continue-on-error: true
+
+      - name: Build extra resources (retry)
+        if: steps.build-resources.outcome == 'failure'
+        run: pnpm --color=always build:resources
+
+      - name: Save bundled binaries cache
+        if: steps.binaries-cache-restore.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v6
+        with:
+          path: freelens/binaries
+          key: ${{ steps.binaries-cache-restore.outputs.cache-primary-key }}
+
+      - name: Build Linux AppImage (x64)
+        id: build-linux
+        run: pnpm --color=always build:app AppImage --x64
+        env:
+          DEBUG: electron-builder,electron-builder:*
+        continue-on-error: true
+
+      - name: Build Linux AppImage (x64) (retry)
+        if: steps.build-linux.outcome == 'failure'
+        run: pnpm --color=always build:app AppImage --x64
+        env:
+          DEBUG: electron-builder,electron-builder:*
+
+      - name: Save Electron cache
+        if: always() && steps.electron-cache-restore.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v6
+        with:
+          path: ${{ env.electron_cache_dir }}
+          key: ${{ steps.electron-cache-restore.outputs.cache-primary-key }}
+
+      - name: Save Electron Builder cache
+        if: always() && steps.electron-builder-cache-restore.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v6
+        with:
+          path: ${{ env.ELECTRON_BUILDER_CACHE }}
+          key: ${{ steps.electron-builder-cache-restore.outputs.cache-primary-key }}
+
+      - name: Upload AppImage artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: freelens-linux-x64-appimage
+          path: freelens/dist/*.AppImage
+          if-no-files-found: error
+          retention-days: 14
