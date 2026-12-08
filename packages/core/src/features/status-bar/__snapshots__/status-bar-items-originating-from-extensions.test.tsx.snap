@@ -89,8 +89,8 @@ exports[`status-bar-items-originating-from-extensions > when application starts 
             data-tab-active="true"
             data-tab-ephemeral="true"
             data-tab-pinned="false"
-            data-testid="app-tab-c62687d0-2c70-4dbd-9aef-b4cb9723b372"
-            id="app-tab-c62687d0-2c70-4dbd-9aef-b4cb9723b372"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
             role="tab"
             tabindex="0"
           >
@@ -113,7 +113,7 @@ exports[`status-bar-items-originating-from-extensions > when application starts 
             <span
               aria-label="Close Welcome"
               class="closeButton"
-              data-testid="app-tab-close-c62687d0-2c70-4dbd-9aef-b4cb9723b372"
+              data-testid="app-tab-close-some-irrelevant-random-id"
               role="button"
               tabindex="-1"
             >

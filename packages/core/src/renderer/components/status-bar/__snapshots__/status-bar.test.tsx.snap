@@ -89,8 +89,8 @@ exports[`<StatusBar /> > when StatusBar's status is set to %p > renders 1`] = `
             data-tab-active="true"
             data-tab-ephemeral="true"
             data-tab-pinned="false"
-            data-testid="app-tab-5c30c577-e928-4f5e-98c5-0c202075df95"
-            id="app-tab-5c30c577-e928-4f5e-98c5-0c202075df95"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
             role="tab"
             tabindex="0"
           >
@@ -113,7 +113,7 @@ exports[`<StatusBar /> > when StatusBar's status is set to %p > renders 1`] = `
             <span
               aria-label="Close Welcome"
               class="closeButton"
-              data-testid="app-tab-close-5c30c577-e928-4f5e-98c5-0c202075df95"
+              data-testid="app-tab-close-some-irrelevant-random-id"
               role="button"
               tabindex="-1"
             >
@@ -702,8 +702,8 @@ exports[`<StatusBar /> > when StatusBar's status is set to %p > renders 2`] = `
             data-tab-active="true"
             data-tab-ephemeral="true"
             data-tab-pinned="false"
-            data-testid="app-tab-a99022b7-08c0-49da-a35e-df381b13c179"
-            id="app-tab-a99022b7-08c0-49da-a35e-df381b13c179"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
             role="tab"
             tabindex="0"
           >
@@ -726,7 +726,7 @@ exports[`<StatusBar /> > when StatusBar's status is set to %p > renders 2`] = `
             <span
               aria-label="Close Welcome"
               class="closeButton"
-              data-testid="app-tab-close-a99022b7-08c0-49da-a35e-df381b13c179"
+              data-testid="app-tab-close-some-irrelevant-random-id"
               role="button"
               tabindex="-1"
             >
@@ -1315,8 +1315,8 @@ exports[`<StatusBar /> > when an extension is enabled specifying the side the el
             data-tab-active="true"
             data-tab-ephemeral="true"
             data-tab-pinned="false"
-            data-testid="app-tab-5084d241-09a0-4c49-bf9b-defba62833fd"
-            id="app-tab-5084d241-09a0-4c49-bf9b-defba62833fd"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
             role="tab"
             tabindex="0"
           >
@@ -1339,7 +1339,7 @@ exports[`<StatusBar /> > when an extension is enabled specifying the side the el
             <span
               aria-label="Close Welcome"
               class="closeButton"
-              data-testid="app-tab-close-5084d241-09a0-4c49-bf9b-defba62833fd"
+              data-testid="app-tab-close-some-irrelevant-random-id"
               role="button"
               tabindex="-1"
             >
@@ -1970,8 +1970,8 @@ exports[`<StatusBar /> > when an extension is enabled with an invalid data type,
             data-tab-active="true"
             data-tab-ephemeral="true"
             data-tab-pinned="false"
-            data-testid="app-tab-54773068-f717-450d-82f2-5fc4940041f4"
-            id="app-tab-54773068-f717-450d-82f2-5fc4940041f4"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
             role="tab"
             tabindex="0"
           >
@@ -1994,7 +1994,7 @@ exports[`<StatusBar /> > when an extension is enabled with an invalid data type,
             <span
               aria-label="Close Welcome"
               class="closeButton"
-              data-testid="app-tab-close-54773068-f717-450d-82f2-5fc4940041f4"
+              data-testid="app-tab-close-some-irrelevant-random-id"
               role="button"
               tabindex="-1"
             >
@@ -2583,8 +2583,8 @@ exports[`<StatusBar /> > when an extension is enabled with an invalid data type,
             data-tab-active="true"
             data-tab-ephemeral="true"
             data-tab-pinned="false"
-            data-testid="app-tab-6ca89ef8-70be-4bf9-b2b4-d6baf1182653"
-            id="app-tab-6ca89ef8-70be-4bf9-b2b4-d6baf1182653"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
             role="tab"
             tabindex="0"
           >
@@ -2607,7 +2607,7 @@ exports[`<StatusBar /> > when an extension is enabled with an invalid data type,
             <span
               aria-label="Close Welcome"
               class="closeButton"
-              data-testid="app-tab-close-6ca89ef8-70be-4bf9-b2b4-d6baf1182653"
+              data-testid="app-tab-close-some-irrelevant-random-id"
               role="button"
               tabindex="-1"
             >
@@ -3196,8 +3196,8 @@ exports[`<StatusBar /> > when an extension is enabled with an invalid data type,
             data-tab-active="true"
             data-tab-ephemeral="true"
             data-tab-pinned="false"
-            data-testid="app-tab-9272857c-f3e8-43b4-b788-98cb0cc053c5"
-            id="app-tab-9272857c-f3e8-43b4-b788-98cb0cc053c5"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
             role="tab"
             tabindex="0"
           >
@@ -3220,7 +3220,7 @@ exports[`<StatusBar /> > when an extension is enabled with an invalid data type,
             <span
               aria-label="Close Welcome"
               class="closeButton"
-              data-testid="app-tab-close-9272857c-f3e8-43b4-b788-98cb0cc053c5"
+              data-testid="app-tab-close-some-irrelevant-random-id"
               role="button"
               tabindex="-1"
             >
@@ -3809,8 +3809,8 @@ exports[`<StatusBar /> > when an extension is enabled with an invalid data type,
             data-tab-active="true"
             data-tab-ephemeral="true"
             data-tab-pinned="false"
-            data-testid="app-tab-74204719-cfd4-4076-98d4-6dafd9ad511f"
-            id="app-tab-74204719-cfd4-4076-98d4-6dafd9ad511f"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
             role="tab"
             tabindex="0"
           >
@@ -3833,7 +3833,7 @@ exports[`<StatusBar /> > when an extension is enabled with an invalid data type,
             <span
               aria-label="Close Welcome"
               class="closeButton"
-              data-testid="app-tab-close-74204719-cfd4-4076-98d4-6dafd9ad511f"
+              data-testid="app-tab-close-some-irrelevant-random-id"
               role="button"
               tabindex="-1"
             >
@@ -4422,8 +4422,8 @@ exports[`<StatusBar /> > when an extension is enabled with an invalid data type,
             data-tab-active="true"
             data-tab-ephemeral="true"
             data-tab-pinned="false"
-            data-testid="app-tab-95972f0c-6640-4bee-925e-2bd56891dd93"
-            id="app-tab-95972f0c-6640-4bee-925e-2bd56891dd93"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
             role="tab"
             tabindex="0"
           >
@@ -4446,7 +4446,7 @@ exports[`<StatusBar /> > when an extension is enabled with an invalid data type,
             <span
               aria-label="Close Welcome"
               class="closeButton"
-              data-testid="app-tab-close-95972f0c-6640-4bee-925e-2bd56891dd93"
+              data-testid="app-tab-close-some-irrelevant-random-id"
               role="button"
               tabindex="-1"
             >
@@ -5035,8 +5035,8 @@ exports[`<StatusBar /> > when an extension is enabled with an invalid data type,
             data-tab-active="true"
             data-tab-ephemeral="true"
             data-tab-pinned="false"
-            data-testid="app-tab-ff6469ea-0637-4033-ad31-be5488eeae88"
-            id="app-tab-ff6469ea-0637-4033-ad31-be5488eeae88"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
             role="tab"
             tabindex="0"
           >
@@ -5059,7 +5059,7 @@ exports[`<StatusBar /> > when an extension is enabled with an invalid data type,
             <span
               aria-label="Close Welcome"
               class="closeButton"
-              data-testid="app-tab-close-ff6469ea-0637-4033-ad31-be5488eeae88"
+              data-testid="app-tab-close-some-irrelevant-random-id"
               role="button"
               tabindex="-1"
             >
@@ -5648,8 +5648,8 @@ exports[`<StatusBar /> > when an extension is enabled with an invalid data type,
             data-tab-active="true"
             data-tab-ephemeral="true"
             data-tab-pinned="false"
-            data-testid="app-tab-a53707f8-bdae-4bc3-b1fa-3fc434af969e"
-            id="app-tab-a53707f8-bdae-4bc3-b1fa-3fc434af969e"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
             role="tab"
             tabindex="0"
           >
@@ -5672,7 +5672,7 @@ exports[`<StatusBar /> > when an extension is enabled with an invalid data type,
             <span
               aria-label="Close Welcome"
               class="closeButton"
-              data-testid="app-tab-close-a53707f8-bdae-4bc3-b1fa-3fc434af969e"
+              data-testid="app-tab-close-some-irrelevant-random-id"
               role="button"
               tabindex="-1"
             >
@@ -6261,8 +6261,8 @@ exports[`<StatusBar /> > when an extension is enabled with no status items > ren
             data-tab-active="true"
             data-tab-ephemeral="true"
             data-tab-pinned="false"
-            data-testid="app-tab-e795393d-822b-4d9a-b210-445ac49e3639"
-            id="app-tab-e795393d-822b-4d9a-b210-445ac49e3639"
+            data-testid="app-tab-some-irrelevant-random-id"
+            id="app-tab-some-irrelevant-random-id"
             role="tab"
             tabindex="0"
           >
@@ -6285,7 +6285,7 @@ exports[`<StatusBar /> > when an extension is enabled with no status items > ren
             <span
               aria-label="Close Welcome"
               class="closeButton"
-              data-testid="app-tab-close-e795393d-822b-4d9a-b210-445ac49e3639"
+              data-testid="app-tab-close-some-irrelevant-random-id"
               role="button"
               tabindex="-1"
             >

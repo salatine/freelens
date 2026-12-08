@@ -6,6 +6,7 @@
  * This replaces the webpack-based auto-registration system.
  */
 
+import getRandomTabIdInjectable from "./get-random-tab-id.injectable";
 import tabsStateInjectable from "./state.injectable";
 import tabsPersistentStorageInjectable from "./storage.injectable";
 import tabsStoreInjectable from "./tabs-store.injectable";
@@ -13,6 +14,11 @@ import tabsStoreInjectable from "./tabs-store.injectable";
 import type { DiContainerForInjection } from "@ogre-tools/injectable";
 
 export function registerInjectables(di: DiContainerForInjection): void {
+  try {
+    di.register(getRandomTabIdInjectable);
+  } catch (e) {
+    /* Ignore duplicate registration */
+  }
   try {
     di.register(tabsPersistentStorageInjectable);
   } catch (e) {
