@@ -179,7 +179,7 @@ jobs:
 
   build-macos:
     name: Build macOS (DMG)
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 60
 
     env:
@@ -214,9 +214,9 @@ jobs:
         uses: actions/cache@v6
         with:
           path: ${{ env.pnpm_cache_dir }}
-          key: macos-15-arm64-node-${{ hashFiles('pnpm-lock.yaml') }}
+          key: macos-15-intel-x64-node-${{ hashFiles('pnpm-lock.yaml') }}
           restore-keys: |
-            macos-15-arm64-node-
+            macos-15-intel-x64-node-
 
       - name: Disable pre post scripts for pnpm
         shell: bash
@@ -236,18 +236,18 @@ jobs:
         uses: actions/cache/restore@v6
         with:
           path: ${{ env.electron_cache_dir }}
-          key: macos-15-arm64-electron-${{ env.electron_version }}
+          key: macos-15-intel-x64-electron-${{ env.electron_version }}
           restore-keys: |
-            macos-15-arm64-electron-
+            macos-15-intel-x64-electron-
 
       - name: Restore Electron Builder cache
         id: electron-builder-cache-restore
         uses: actions/cache/restore@v6
         with:
           path: ${{ env.ELECTRON_BUILDER_CACHE }}
-          key: macos-15-arm64-electron-builder-${{ env.electron_builder_version }}
+          key: macos-15-intel-x64-electron-builder-${{ env.electron_builder_version }}
           restore-keys: |
-            macos-15-arm64-electron-builder-
+            macos-15-intel-x64-electron-builder-
 
       - name: Restore bundled binaries cache
         id: binaries-cache-restore
@@ -306,16 +306,16 @@ jobs:
           path: freelens/binaries
           key: ${{ steps.binaries-cache-restore.outputs.cache-primary-key }}
 
-      - name: Build macOS DMG (arm64)
+      - name: Build macOS DMG (x64)
         id: build-macos
-        run: pnpm --color=always build:app dmg --arm64
+        run: pnpm --color=always build:app dmg --x64
         env:
           DEBUG: electron-builder,electron-builder:*
         continue-on-error: true
 
-      - name: Build macOS DMG (arm64) (retry)
+      - name: Build macOS DMG (x64) (retry)
         if: steps.build-macos.outcome == 'failure'
-        run: pnpm --color=always build:app dmg --arm64
+        run: pnpm --color=always build:app dmg --x64
         env:
           DEBUG: electron-builder,electron-builder:*
 
@@ -336,7 +336,7 @@ jobs:
       - name: Upload macOS DMG artifact
         uses: actions/upload-artifact@v7
         with:
-          name: freelens-macos-arm64-dmg
+          name: freelens-macos-x64-dmg
           path: freelens/dist/*.dmg
           if-no-files-found: error
           retention-days: 14
